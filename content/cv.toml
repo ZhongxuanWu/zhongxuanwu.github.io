@@ -1,0 +1,96 @@
+# CV page. Sections appear in this order. Dates are "YYYY-MM", "YYYY", or "present".
+# Each section holds `entry` rows, optionally split into labelled `group`s.
+
+[[section]]
+id = "education"
+title = { en = "Education", zh = "教育经历" }
+
+  [[section.entry]]
+  start = "2022-08"
+  end = "present"
+  title = { en = "Ph.D. in Neuroscience", zh = "神经科学博士" }
+  org = { en = "The University of Texas at Austin", zh = "德克萨斯大学奥斯汀分校" }
+  detail = { en = "Department of Neuroscience · Advisor: Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)", zh = "神经科学系 · 导师：[Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research) 教授" }
+
+  [[section.entry]]
+  start = "2018-09"
+  end = "2022-06"
+  title = { en = "B.S. in Biology", zh = "生物学学士" }
+  org = { en = "Peking University", zh = "北京大学" }
+  detail = { en = "School of Life Sciences · Advisor: Prof. [Louis Tao](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html)", zh = "生命科学学院 · 导师：[陶乐天](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html)教授" }
+
+[[section]]
+id = "services"
+title = { en = "Services", zh = "学术服务" }
+
+  [[section.group]]
+  title = { en = "Peer review", zh = "审稿" }
+
+    [[section.group.entry]]
+    label = { en = "Journals", zh = "期刊" }
+    items = [
+      { en = "*Nature* (co-reviewer)", zh = "*Nature*（共同审稿）" },
+      "*PLOS Computational Biology*",
+    ]
+
+    [[section.group.entry]]
+    label = { en = "Conferences", zh = "会议" }
+    items = [
+      "IEEE International Conference on Vehicular Electronics and Safety (ICVES), 2025",
+      "Conference on Cognitive Computational Neuroscience (CCN), 2024",
+    ]
+
+[[section]]
+id = "experiences"
+title = { en = "Experiences", zh = "经历" }
+
+  [[section.group]]
+  title = { en = "Teaching", zh = "教学" }
+
+    [[section.group.entry]]
+    start = "2025-01"
+    end = "2025-05"
+    title = { en = "Teaching Assistant, NEURO 337 Neural Computation", zh = "助教，NEURO 337 Neural Computation" }
+    org = { en = "Instructor: Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)", zh = "授课教师：[Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research) 教授" }
+    detail = { en = "An upper-division course in theoretical and computational neuroscience. I wrote complete solutions for the homework and exams, gave four review lectures, and led Q&A sessions.", zh = "高年级理论与计算神经科学课程。我负责撰写全部作业与考试的完整解答，主讲四次复习课，并组织多场答疑。" }
+
+    [[section.group.entry]]
+    start = "2023-08"
+    end = "2023-12"
+    title = { en = "Teaching Assistant, NEURO 365L Neurobiology Lab", zh = "助教，NEURO 365L Neurobiology Lab" }
+    org = { en = "Instructor: Prof. [Nace Golding](https://golding9.wixsite.com/website)", zh = "授课教师：[Nace Golding](https://golding9.wixsite.com/website) 教授" }
+    detail = { en = "An upper-division electrophysiology lab. I prepared solutions for each session, tested the equipment before class, guided students through patch-clamp recordings and drug-effect experiments, and ran post-lab Q&A sessions.", zh = "高年级电生理实验课程。我负责准备每次课的解题方案、课前调试实验设备、指导学生完成膜片钳记录与药物作用实验，并组织实验后的答疑讨论。" }
+
+[[section]]
+id = "honors"
+title = { en = "Honors & Awards", zh = "荣誉与奖励" }
+
+  [[section.entry]]
+  start = "2025"
+  end = "2026"
+  title = "Professional Development Award"
+  org = { en = "The University of Texas at Austin", zh = "德克萨斯大学奥斯汀分校" }
+
+  [[section.entry]]
+  start = "2024"
+  end = "2025"
+  title = "Professional Development Award"
+  org = { en = "The University of Texas at Austin", zh = "德克萨斯大学奥斯汀分校" }
+
+  [[section.entry]]
+  start = "2020"
+  end = "2021"
+  title = "Award for Academic Excellence"
+  org = { en = "Peking University", zh = "北京大学" }
+
+  [[section.entry]]
+  start = "2019"
+  end = "2020"
+  title = "Qin Wanshun & Jin Yunhui Scholarship"
+  org = { en = "Peking University", zh = "北京大学" }
+
+  [[section.entry]]
+  start = "2019"
+  end = "2020"
+  title = "Award for Academic Excellence"
+  org = { en = "Peking University", zh = "北京大学" }
