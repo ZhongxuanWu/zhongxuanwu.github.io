@@ -13,8 +13,6 @@ google_analytics = "G-JLVR8LC70B"
 
 [person]
 name = { en = "Zhongxuan Wu", zh = "吴中璇" }
-other_name = { en = "吴中璇", zh = "Zhongxuan Wu" }
-eyebrow = { en = "Ph.D. Student · Neuroscience · UT Austin", zh = "博士生 · 神经科学 · UT Austin" }
 location = { en = "Austin, TX", zh = "美国奥斯汀" }
 photo = "profile.webp"
 email = "zhongxuanwu@utexas.edu"
@@ -90,7 +88,6 @@ filter_none = "No publications match your filter."
 news_lead = "Talks, papers, and other updates."
 cv_lead = "Education, service, and teaching."
 projects = "Projects"
-footer_note = "Built with plain HTML, CSS, and a little Python."
 not_found_title = "Page not found"
 not_found_text = "Sorry, nothing lives at this address. Taking you to the home page in a few seconds…"
 not_found_link = "Go to the home page"
@@ -141,7 +138,6 @@ filter_none = "没有符合条件的论文。"
 news_lead = "报告、论文与其他近况。"
 cv_lead = "教育、学术服务与教学经历。"
 projects = "项目"
-footer_note = "由纯 HTML、CSS 和一点 Python 搭建。"
 not_found_title = "页面不存在"
 not_found_text = "抱歉，这个地址没有内容。几秒后将带你回到首页……"
 not_found_link = "返回首页"

@@ -13,20 +13,6 @@ lead.zh = '''
 我的长期目标是以科学的方式理解生物智能。我研究神经群体活动如何支持记忆、推断与适应性行为。我的研究以假设为导向：把相互竞争的理论形式化为可解释的统计或计算模型，再让神经数据来检验哪一种更符合事实。
 '''
 
-  [[research.theme]]
-  title = { en = "Dynamics of memory and decisions", zh = "记忆与决策的动力学" }
-  text.en = "How population activity unfolds over time during hippocampal replay and perceptual decisions, captured with state-space and switching models."
-  text.zh = "海马重放与知觉决策过程中，神经群体活动如何随时间展开；我用状态空间模型与切换模型来刻画它。"
-
-  [[research.theme]]
-  title = { en = "Identifiable latent representations", zh = "可辨识的潜在表征" }
-  text.en = "Methods that reliably recover low-dimensional structure and dynamics from neural recordings, so brains and artificial networks can be compared on equal footing."
-  text.zh = "从神经记录中可靠地恢复低维结构与动力学的方法，让大脑与人工神经网络可以在同一标准下比较。"
-
-  [[research.theme]]
-  title = { en = "Learning in distributed circuits", zh = "分布式环路中的学习" }
-  text.en = "Where I'm heading: how interacting brain areas learn the structure of an environment, represent uncertainty, and adapt decisions as the world changes."
-  text.zh = "我接下来的方向：多个脑区如何协同学习环境结构、表征不确定性，并在环境变化时调整决策。"
 
   [[research.project]]
   id = "hippocampal_replay"

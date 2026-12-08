@@ -357,13 +357,6 @@ def layout(p: Page, title: str, body: str, description: str | None = None, lang_
     ) + f'<link rel="alternate" hreflang="x-default" href="{p.absolute_url(ROUTES[p.key])}">' if p.key in ROUTES else ""
     year = dt.date.today().year
 
-    footer_links = " ".join([
-        email_link(p, esc(ui["email"])),
-        ext_link(person["scholar"], esc(ui["scholar"])),
-        ext_link(person["github"], esc(ui["github"])),
-        ext_link(person["linkedin"], esc(ui["linkedin"])),
-    ])
-
     return f"""<!doctype html>
 <html lang="{HTML_LANG[p.lang]}" data-theme="light">
 <head>
@@ -420,8 +413,7 @@ def layout(p: Page, title: str, body: str, description: str | None = None, lang_
 </main>
 <footer class="site-footer">
   <div class="container footer-inner">
-    <p>© {year} {esc(name)} · {esc(ui["footer_note"])}</p>
-    <p class="footer-links">{footer_links}</p>
+    <p>© {year} {esc(name)}</p>
   </div>
 </footer>
 <button class="to-top" type="button" aria-label="{esc(ui["back_to_top"])}" title="{esc(ui["back_to_top"])}">{icon("up")}</button>
@@ -596,14 +588,11 @@ def render_about(p: Page) -> str:
         f'<li>{ext_link(person["linkedin"], icon("linkedin") + esc(ui["linkedin"]))}</li>',
         f'<li class="contact-place">{icon("pin")}{esc(p.t(person["location"]))}</li>',
     ])
-    other_lang = "zh" if p.lang == "en" else "en"
     selected = "\n".join(pub_selected(p, pub) for pub in p.data["pubs"] if pub["selected"])
     news = p.data["news"][: home.get("news_limit", 5)]
     body = f"""<section class="intro">
   <div class="intro-text">
-    <p class="eyebrow">{esc(p.t(person["eyebrow"]))}</p>
     <h1 class="intro-name">{esc(p.t(person["name"]))}</h1>
-    <p class="other-name" lang="{HTML_LANG[other_lang]}">{esc(p.t(person["other_name"]))}</p>
     <p class="intro-lead">{p.inline(p.t(home["lead"]))}</p>
     <ul class="contact">{contact}</ul>
   </div>
@@ -658,12 +647,6 @@ def render_projects(p: Page, which: str) -> str:
     labels = p.data["projects"]["research"].get("svg_labels", {}).get(p.lang, {})
     title = p.t(data["title"])
     parts = [page_head(p, title, p.blocks(p.t(data["lead"])), above=subnav(p))]
-    if data.get("theme"):
-        themes = "\n".join(
-            f'<li class="theme"><span class="theme-num">{n:02d}</span>'
-            f'<p class="theme-title">{esc(p.t(th["title"]))}</p><p>{p.inline(p.t(th["text"]))}</p></li>'
-            for n, th in enumerate(data["theme"], 1))
-        parts.append(f'<ol class="themes">\n{themes}\n</ol>')
     parts.append('<div class="projects">\n' + "\n".join(project(p, x, labels) for x in data["project"]) + "\n</div>")
     return layout(p, title, "\n".join(parts))
 
