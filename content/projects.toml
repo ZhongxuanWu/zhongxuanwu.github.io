@@ -179,7 +179,7 @@ lead.de = "Was ich aus Neugier baue: klein, verspielt und gelegentlich nützlich
   [[fun.project]]
   id = "rank-ai-capacity"
   title = "Rank AI Capacity"
-  tags = { en = "Web app · Crowd forecasting · 16 languages", zh = "网页应用 · 群体预测 · 16 种语言", de = "Web-App · Crowd-Prognosen · 16 Sprachen" }
+  tags = { en = "Web app · Crowd forecasting", zh = "网页应用 · 群体预测", de = "Web-App · Crowd-Prognosen" }
   image = "fun/rank-ai-capacity.webp"
   link_image = "https://zhongxuanwu.github.io/rank-ai-capacity/"
   alt = { en = "The Rank AI Capacity voting page: two future AI capabilities side by side", zh = "Rank AI Capacity 投票页面：两项未来 AI 能力并排展示", de = "Die Abstimmungsseite von Rank AI Capacity: zwei zukünftige KI-Fähigkeiten nebeneinander" }
@@ -202,4 +202,30 @@ Die Fähigkeiten reichen von „unmittelbar bevorstehend“ bis „prinzipiell u
     { label = { en = "Cast a vote", zh = "去投票", de = "Abstimmen" }, url = "https://zhongxuanwu.github.io/rank-ai-capacity/" },
     { label = { en = "Leaderboard", zh = "排行榜", de = "Rangliste" }, url = "https://zhongxuanwu.github.io/rank-ai-capacity/leaderboard.html" },
     { label = { en = "Source code", zh = "源代码", de = "Quellcode" }, url = "https://github.com/ZhongxuanWu/rank-ai-capacity" },
+  ]
+
+  [[fun.project]]
+  id = "zotero-mcp"
+  title = "zotero-mcp"
+  tags = { en = "MCP server · Research tools", zh = "MCP 服务器 · 科研工具", de = "MCP-Server · Forschungswerkzeuge" }
+  image = "fun/zotero-mcp.webp"
+  link_image = "https://github.com/ZhongxuanWu/zotero-mcp"
+  alt = { en = "The zotero-mcp thumbnail: a stack of papers marked with a red Z, linked to a chat bubble", zh = "zotero-mcp 缩略图：一叠标有红色 Z 的论文，连向一个对话气泡", de = "Das Vorschaubild von zotero-mcp: ein Stapel Artikel mit einem roten Z, verbunden mit einer Sprechblase" }
+  summary.en = '''
+My paper library lives in Zotero, and I wanted the AI agents I work with to be able to look things up in it. zotero-mcp is a small server that speaks the Model Context Protocol (MCP), so tools like Claude Code or Codex CLI can browse my collections, search for papers, pull up an item’s details, and read the PDF text Zotero has already indexed. It was inspired by [llm-for-zotero](https://github.com/yilewang/llm-for-zotero): that project brings LLMs into Zotero, and this one brings Zotero into LLMs.
+
+It runs locally and is strictly read-only, working from the synced copy of your library through Zotero’s Web API rather than the database on your computer. You can focus it on a single collection to keep the model on topic, or point it at a public library without any API key. I’m sharing it as a small experiment for anyone who wants to try the idea or build on it, so expect a few bugs and rough edges: it hasn’t been through real-world use yet.
+'''
+  summary.zh = '''
+我的论文都存放在 Zotero 里，我希望平时用的 AI 智能体也能直接在里面查资料。zotero-mcp 是一个遵循模型上下文协议（MCP）的小型服务器，让 Claude Code、Codex CLI 这类工具可以浏览我的文献分类、搜索论文、查看条目详情，并读取 Zotero 已经索引好的 PDF 全文。它的灵感来自 [llm-for-zotero](https://github.com/yilewang/llm-for-zotero)：那个项目把 LLM 带进 Zotero，而这个项目把 Zotero 带进 LLM。
+
+它在本地运行，只读不写，通过 Zotero Web API 读取已同步的文献库，而不是直接访问电脑上的数据库。你可以把它限定在某一个分类上，让模型专注于相关文献；也可以不用任何 API 密钥，直接读取公开的文献库。我把它作为一个小实验分享出来，欢迎感兴趣的人试用或在此基础上继续开发。不过它还没有经过真实使用的检验，难免会有 bug 和不完善的地方。
+'''
+  summary.de = '''
+Meine Literatursammlung liegt in Zotero, und ich wollte, dass die KI-Agenten, mit denen ich arbeite, dort ebenfalls nachschlagen können. zotero-mcp ist ein kleiner Server für das Model Context Protocol (MCP), über den Werkzeuge wie Claude Code oder Codex CLI meine Sammlungen durchstöbern, nach Artikeln suchen, die Details eines Eintrags abrufen und den PDF-Text lesen können, den Zotero bereits indexiert hat. Inspiriert wurde das Projekt von [llm-for-zotero](https://github.com/yilewang/llm-for-zotero): Jenes bringt LLMs in Zotero, dieses bringt Zotero in LLMs.
+
+Der Server läuft lokal, greift ausschließlich lesend zu und arbeitet über die Zotero-Web-API mit der synchronisierten Kopie Ihrer Bibliothek statt mit der Datenbank auf Ihrem Rechner. Sie können ihn auf eine einzelne Sammlung beschränken, damit das Modell beim Thema bleibt, oder ganz ohne API-Schlüssel auf eine öffentliche Bibliothek richten. Ich teile ihn als kleines Experiment für alle, die die Idee ausprobieren oder darauf aufbauen möchten. Rechnen Sie aber mit Fehlern und Ecken und Kanten: Im echten Einsatz hat er sich noch nicht bewährt.
+'''
+  links = [
+    { label = { en = "Source code", zh = "源代码", de = "Quellcode" }, url = "https://github.com/ZhongxuanWu/zotero-mcp" },
   ]
