@@ -30,7 +30,7 @@ I'm a Ph.D. student in the [Department of Neuroscience](https://neuroscience.ute
 
 My overarching goal is to understand biological intelligence scientifically. I study how neural populations support memory, inference, and adaptive behavior, building interpretable statistical and computational models (state-space models, identifiable latent-variable models, and recurrent neural networks) that characterize the geometry and dynamics of neural representations. My work spans [hippocampal replay, perceptual decisions in primate frontal cortex, and methods for recovering latent structure](page:research) from neural recordings. Looking ahead, I'm excited about how distributed neural circuits learn the structure of their environment, represent uncertainty, and use both to make adaptive decisions.
 
-Outside the lab, I love road trips for [hikes](img:life/hike.webp) and [park barbecues](img:life/barbecue.webp). I'm also a [gamer](img:life/gaming.webp) and a [sports fan](img:life/football.webp).
+Outside the lab, I love road trips for [hikes](img:life/hike.webp) and [park barbecues](img:life/barbecue.webp). I'm also a [gamer](img:life/maliketh.webp) and a [sports fan](img:life/football.webp).
 '''
 
 bio.zh = '''
@@ -38,7 +38,7 @@ bio.zh = '''
 
 我的长期目标是以科学的方式理解生物智能。我研究神经群体活动如何支持记忆、推断与适应性行为，并构建可解释的统计与计算模型（包括状态空间模型、可辨识的潜变量模型和循环神经网络），以刻画神经表征的几何结构与动力学。我的研究涵盖[海马重放、灵长类额叶皮层中的知觉决策，以及从神经记录中恢复潜在结构的方法](page:research)。未来，我希望进一步探索分布式神经环路如何学习环境结构、表征不确定性，并以此做出适应性决策。
 
-研究之外，我喜欢自驾出行，去[徒步](img:life/hike.webp)，或者在公园里[烧烤](img:life/barbecue.webp)。我也是[游戏玩家](img:life/gaming.webp)和[体育迷](img:life/football.webp)。
+研究之外，我喜欢自驾出行，去[徒步](img:life/hike.webp)，或者在公园里[烧烤](img:life/barbecue.webp)。我也是[游戏玩家](img:life/maliketh.webp)和[体育迷](img:life/football.webp)。
 '''
 
 bio.de = '''
@@ -46,7 +46,7 @@ Ich promoviere am [Department of Neuroscience](https://neuroscience.utexas.edu/)
 
 Mein übergeordnetes Ziel ist es, biologische Intelligenz wissenschaftlich zu verstehen. Ich untersuche, wie neuronale Populationen Gedächtnis, Inferenz und adaptives Verhalten ermöglichen, und entwickle dafür interpretierbare statistische und computationale Modelle (Zustandsraummodelle, identifizierbare Modelle mit latenten Variablen und rekurrente neuronale Netze), die Geometrie und Dynamik neuronaler Repräsentationen beschreiben. Meine Arbeit reicht vom [Replay im Hippocampus über perzeptuelle Entscheidungen im frontalen Kortex von Primaten bis zu Methoden, die latente Strukturen aus neuronalen Ableitungen gewinnen](page:research). Künftig möchte ich verstehen, wie verteilte neuronale Schaltkreise die Struktur ihrer Umwelt lernen, Unsicherheit repräsentieren und beides für adaptive Entscheidungen nutzen.
 
-Abseits des Labors unternehme ich gern Roadtrips zum [Wandern](img:life/hike.webp) und zum [Grillen im Park](img:life/barbecue.webp). Außerdem [spiele ich leidenschaftlich gern Videospiele](img:life/gaming.webp) und [verfolge begeistert Sport](img:life/football.webp).
+Abseits des Labors unternehme ich gern Roadtrips zum [Wandern](img:life/hike.webp) und zum [Grillen im Park](img:life/barbecue.webp). Außerdem [spiele ich leidenschaftlich gern Videospiele](img:life/maliketh.webp) und [verfolge begeistert Sport](img:life/football.webp).
 '''
 
 # How many of the latest news items the About page shows.
