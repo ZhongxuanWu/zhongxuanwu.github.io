@@ -1,7 +1,8 @@
 # Site identity, the About page, and interface text.
 #
-# Any text field can be a plain string (shared by both languages) or a table
-# with one entry per language: { en = "...", zh = "..." }.
+# Any text field can be a plain string (shared by all languages) or a table
+# with one entry per language: { en = "...", zh = "...", de = "..." }.
+# A missing language falls back to English.
 #
 # Prose fields accept a little Markdown: blank lines separate paragraphs,
 # [text](url) makes a link, *text* is italic and **text** is bold.
@@ -13,7 +14,6 @@ google_analytics = "G-JLVR8LC70B"
 
 [person]
 name = { en = "Zhongxuan Wu", zh = "吴中璇" }
-location = { en = "Austin, TX", zh = "美国奥斯汀" }
 photo = "profile.webp"
 email = "zhongxuanwu@utexas.edu"
 scholar = "https://scholar.google.com/citations?user=mm1AGEkAAAAJ"
@@ -23,6 +23,7 @@ linkedin = "https://www.linkedin.com/in/zhongxuanwu/"
 [home]
 lead.en = "I build interpretable models of neural population activity to understand how brains support memory, inference, and adaptive behavior."
 lead.zh = "我构建可解释的神经群体活动模型，探究大脑如何支持记忆、推断与适应性行为。"
+lead.de = "Ich entwickle interpretierbare Modelle neuronaler Populationsaktivität, um zu verstehen, wie das Gehirn Gedächtnis, Inferenz und adaptives Verhalten ermöglicht."
 
 bio.en = '''
 I'm a Ph.D. student in the [Department of Neuroscience](https://neuroscience.utexas.edu/) at [The University of Texas at Austin](https://www.utexas.edu/), advised by Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research). Before coming to Austin, I received my B.S. in Biology from [Peking University](https://www.pku.edu.cn/) in 2022, where I worked with Prof. [Louis Tao](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html). As an undergraduate, I was also a research intern at [MIT BCS](https://bcs.mit.edu/), working with Drs. [Wei-Long Zheng](https://weilongzheng.github.io/), [Guangyu Robert Yang](https://scholar.google.com/citations?user=hrI8aH8AAAAJ&hl=en&oi=sra), and [Michael Halassa](https://halassalab.tufts.edu/).
@@ -40,10 +41,21 @@ bio.zh = '''
 研究之外，我喜欢自驾出行，去[徒步](img:life/hike.webp)，或者在公园里[烧烤](img:life/barbecue.webp)。我也是[游戏玩家](img:life/gaming.webp)和[体育迷](img:life/football.webp)。
 '''
 
+bio.de = '''
+Ich promoviere am [Department of Neuroscience](https://neuroscience.utexas.edu/) der [University of Texas at Austin](https://www.utexas.edu/), betreut von Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research). Zuvor habe ich 2022 meinen B.S. in Biologie an der [Peking University](https://www.pku.edu.cn/) abgeschlossen, wo ich bei Prof. [Louis Tao](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html) geforscht habe. Während des Studiums habe ich außerdem ein Forschungspraktikum am [MIT BCS](https://bcs.mit.edu/) absolviert und dort mit Dr. [Wei-Long Zheng](https://weilongzheng.github.io/), Dr. [Guangyu Robert Yang](https://scholar.google.com/citations?user=hrI8aH8AAAAJ&hl=en&oi=sra) und Dr. [Michael Halassa](https://halassalab.tufts.edu/) zusammengearbeitet.
+
+Mein übergeordnetes Ziel ist es, biologische Intelligenz wissenschaftlich zu verstehen. Ich untersuche, wie neuronale Populationen Gedächtnis, Inferenz und adaptives Verhalten ermöglichen, und entwickle dafür interpretierbare statistische und computationale Modelle (Zustandsraummodelle, identifizierbare Modelle mit latenten Variablen und rekurrente neuronale Netze), die Geometrie und Dynamik neuronaler Repräsentationen beschreiben. Meine Arbeit reicht vom [Replay im Hippocampus über perzeptuelle Entscheidungen im frontalen Kortex von Primaten bis zu Methoden, die latente Strukturen aus neuronalen Ableitungen gewinnen](page:research). Künftig möchte ich verstehen, wie verteilte neuronale Schaltkreise die Struktur ihrer Umwelt lernen, Unsicherheit repräsentieren und beides für adaptive Entscheidungen nutzen.
+
+Abseits des Labors unternehme ich gern Roadtrips zum [Wandern](img:life/hike.webp) und zum [Grillen im Park](img:life/barbecue.webp). Außerdem [spiele ich leidenschaftlich gern Videospiele](img:life/gaming.webp) und [verfolge begeistert Sport](img:life/football.webp).
+'''
+
 # How many of the latest news items the About page shows.
 news_limit = 5
 
 [ui.en]
+lang_name = "English"
+lang_short = "EN"
+lang_menu = "Language"
 site_description = "Zhongxuan Wu is a neuroscience Ph.D. student at UT Austin who builds interpretable models of neural population activity to study memory, inference, and adaptive behavior."
 nav_about = "About"
 nav_publications = "Publications"
@@ -56,9 +68,6 @@ nav_cv = "CV"
 nav_news = "News"
 menu = "Menu"
 skip = "Skip to content"
-lang_switch = "中文"
-lang_switch_short = "中"
-lang_switch_label = "阅读中文版"
 theme_system = "Theme: system (click for light)"
 theme_light = "Theme: light (click for dark)"
 theme_dark = "Theme: dark (click for system)"
@@ -82,11 +91,9 @@ journals = "Journal articles"
 conferences = "Conference papers & abstracts"
 filter_placeholder = "Filter by title, author, venue, or year"
 filter_label = "Filter publications"
-filter_all = "{n} publications"
 filter_some = "{k} of {n} publications"
 filter_none = "No publications match your filter."
 news_lead = "Talks, papers, and other updates."
-cv_lead = "Education, service, and teaching."
 projects = "Projects"
 not_found_title = "Page not found"
 not_found_text = "Sorry, nothing lives at this address. Taking you to the home page in a few seconds…"
@@ -94,6 +101,9 @@ not_found_link = "Go to the home page"
 present = "Present"
 
 [ui.zh]
+lang_name = "中文"
+lang_short = "中文"
+lang_menu = "语言"
 site_description = "吴中璇，德克萨斯大学奥斯汀分校神经科学系博士生，构建可解释的神经群体活动模型，研究记忆、推断与适应性行为。"
 nav_about = "关于"
 nav_publications = "论文"
@@ -106,9 +116,6 @@ nav_cv = "简历"
 nav_news = "动态"
 menu = "菜单"
 skip = "跳到正文"
-lang_switch = "English"
-lang_switch_short = "EN"
-lang_switch_label = "Read in English"
 theme_system = "主题：跟随系统（点击切换为浅色）"
 theme_light = "主题：浅色（点击切换为深色）"
 theme_dark = "主题：深色（点击切换为跟随系统）"
@@ -132,13 +139,59 @@ journals = "期刊论文"
 conferences = "会议论文与摘要"
 filter_placeholder = "按标题、作者、期刊或年份筛选"
 filter_label = "筛选论文"
-filter_all = "共 {n} 篇论文"
 filter_some = "{n} 篇中的 {k} 篇"
 filter_none = "没有符合条件的论文。"
 news_lead = "报告、论文与其他近况。"
-cv_lead = "教育、学术服务与教学经历。"
 projects = "项目"
 not_found_title = "页面不存在"
 not_found_text = "抱歉，这个地址没有内容。几秒后将带你回到首页……"
 not_found_link = "返回首页"
 present = "至今"
+
+[ui.de]
+lang_name = "Deutsch"
+lang_short = "DE"
+lang_menu = "Sprache"
+site_description = "Zhongxuan Wu promoviert in Neurowissenschaften an der UT Austin und entwickelt interpretierbare Modelle neuronaler Populationsaktivität, um Gedächtnis, Inferenz und adaptives Verhalten zu erforschen."
+nav_about = "Über mich"
+nav_publications = "Publikationen"
+nav_projects = "Projekte"
+nav_research = "Forschung"
+nav_fun = "Nebenprojekte"
+nav_research_hint = "Wissenschaft und Publikationen"
+nav_fun_hint = "Was ich zum Spaß baue"
+nav_cv = "Lebenslauf"
+nav_news = "Neuigkeiten"
+menu = "Menü"
+skip = "Zum Inhalt springen"
+theme_system = "Design: System (klicken für hell)"
+theme_light = "Design: hell (klicken für dunkel)"
+theme_dark = "Design: dunkel (klicken für System)"
+back_to_top = "Nach oben"
+close = "Schließen"
+email = "E-Mail"
+scholar = "Google Scholar"
+github = "GitHub"
+linkedin = "LinkedIn"
+about = "Über mich"
+selected_publications = "Ausgewählte Publikationen"
+all_publications = "Alle Publikationen"
+news = "Neuigkeiten"
+all_news = "Alle Neuigkeiten"
+more_authors = "und {n} weitere"
+code = "Code"
+cover = "Titelbild"
+equal_contribution = "Geteilte Erstautorschaft"
+publications_lead = "Zeitschriftenartikel und Konferenzbeiträge, die neuesten zuerst. Zitationen finden Sie bei [Google Scholar](https://scholar.google.com/citations?user=mm1AGEkAAAAJ)."
+journals = "Zeitschriftenartikel"
+conferences = "Konferenzbeiträge und Abstracts"
+filter_placeholder = "Nach Titel, Namen, Zeitschrift oder Jahr filtern"
+filter_label = "Publikationen filtern"
+filter_some = "{k} von {n} Publikationen"
+filter_none = "Keine Publikation passt zu Ihrem Filter."
+news_lead = "Vorträge, Publikationen und andere Neuigkeiten."
+projects = "Projekte"
+not_found_title = "Seite nicht gefunden"
+not_found_text = "Unter dieser Adresse gibt es leider nichts. In wenigen Sekunden geht es weiter zur Startseite …"
+not_found_link = "Zur Startseite"
+present = "heute"

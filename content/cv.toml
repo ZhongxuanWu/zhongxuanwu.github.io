@@ -3,38 +3,38 @@
 
 [[section]]
 id = "education"
-title = { en = "Education", zh = "教育经历" }
+title = { en = "Education", zh = "教育经历", de = "Ausbildung" }
 
   [[section.entry]]
   start = "2022-08"
   end = "present"
-  title = { en = "Ph.D. in Neuroscience", zh = "神经科学博士" }
+  title = { en = "Ph.D. in Neuroscience", zh = "神经科学博士", de = "Promotion in Neurowissenschaften" }
   org = { en = "The University of Texas at Austin", zh = "德克萨斯大学奥斯汀分校" }
-  detail = { en = "Department of Neuroscience · Advisor: Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)", zh = "神经科学系 · 导师：[Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research) 教授" }
+  detail = { en = "Department of Neuroscience · Advisor: Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)", zh = "神经科学系 · 导师：[Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research) 教授", de = "Department of Neuroscience · Betreuung: Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)" }
 
   [[section.entry]]
   start = "2018-09"
   end = "2022-06"
-  title = { en = "B.S. in Biology", zh = "生物学学士" }
+  title = { en = "B.S. in Biology", zh = "生物学学士", de = "B.S. in Biologie" }
   org = { en = "Peking University", zh = "北京大学" }
-  detail = { en = "School of Life Sciences · Advisor: Prof. [Louis Tao](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html)", zh = "生命科学学院 · 导师：[陶乐天](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html)教授" }
+  detail = { en = "School of Life Sciences · Advisor: Prof. [Louis Tao](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html)", zh = "生命科学学院 · 导师：[陶乐天](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html)教授", de = "School of Life Sciences · Betreuung: Prof. [Louis Tao](https://www.bio.pku.edu.cn/homes/Index/news_cont_jl/16/13.html)" }
 
 [[section]]
 id = "services"
-title = { en = "Services", zh = "学术服务" }
+title = { en = "Services", zh = "学术服务", de = "Wissenschaftliches Engagement" }
 
   [[section.group]]
-  title = { en = "Peer review", zh = "审稿" }
+  title = { en = "Peer review", zh = "审稿", de = "Peer Review" }
 
     [[section.group.entry]]
-    label = { en = "Journals", zh = "期刊" }
+    label = { en = "Journals", zh = "期刊", de = "Zeitschriften" }
     items = [
-      { en = "*Nature* (co-reviewer)", zh = "*Nature*（共同审稿）" },
+      { en = "*Nature* (co-reviewer)", zh = "*Nature*（共同审稿）", de = "*Nature* (Co-Review)" },
       "*PLOS Computational Biology*",
     ]
 
     [[section.group.entry]]
-    label = { en = "Conferences", zh = "会议" }
+    label = { en = "Conferences", zh = "会议", de = "Konferenzen" }
     items = [
       "IEEE International Conference on Vehicular Electronics and Safety (ICVES), 2025",
       "Conference on Cognitive Computational Neuroscience (CCN), 2024",
@@ -42,28 +42,28 @@ title = { en = "Services", zh = "学术服务" }
 
 [[section]]
 id = "experiences"
-title = { en = "Experiences", zh = "经历" }
+title = { en = "Experiences", zh = "经历", de = "Erfahrung" }
 
   [[section.group]]
-  title = { en = "Teaching", zh = "教学" }
+  title = { en = "Teaching", zh = "教学", de = "Lehre" }
 
     [[section.group.entry]]
     start = "2025-01"
     end = "2025-05"
-    title = { en = "Teaching Assistant, NEURO 337 Neural Computation", zh = "助教，NEURO 337 Neural Computation" }
-    org = { en = "Instructor: Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)", zh = "授课教师：[Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research) 教授" }
-    detail = { en = "An upper-division course in theoretical and computational neuroscience. I wrote complete solutions for the homework and exams, gave four review lectures, and led Q&A sessions.", zh = "高年级理论与计算神经科学课程。我负责撰写全部作业与考试的完整解答，主讲四次复习课，并组织多场答疑。" }
+    title = { en = "Teaching Assistant, NEURO 337 Neural Computation", zh = "助教，NEURO 337 Neural Computation", de = "Lehrassistenz, NEURO 337 Neural Computation" }
+    org = { en = "Instructor: Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)", zh = "授课教师：[Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research) 教授", de = "Lehrveranstaltung von Prof. [Xue-Xin Wei](https://sites.google.com/view/xxweineuraltheory/research)" }
+    detail = { en = "An upper-division course in theoretical and computational neuroscience. I wrote complete solutions for the homework and exams, gave four review lectures, and led Q&A sessions.", zh = "高年级理论与计算神经科学课程。我负责撰写全部作业与考试的完整解答，主讲四次复习课，并组织多场答疑。", de = "Ein Kurs in theoretischer und computationaler Neurowissenschaft für fortgeschrittene Bachelorstudierende. Ich habe vollständige Musterlösungen für Hausaufgaben und Prüfungen geschrieben, vier Wiederholungsvorlesungen gehalten und Fragestunden geleitet." }
 
     [[section.group.entry]]
     start = "2023-08"
     end = "2023-12"
-    title = { en = "Teaching Assistant, NEURO 365L Neurobiology Lab", zh = "助教，NEURO 365L Neurobiology Lab" }
-    org = { en = "Instructor: Prof. [Nace Golding](https://golding9.wixsite.com/website)", zh = "授课教师：[Nace Golding](https://golding9.wixsite.com/website) 教授" }
-    detail = { en = "An upper-division electrophysiology lab. I prepared solutions for each session, tested the equipment before class, guided students through patch-clamp recordings and drug-effect experiments, and ran post-lab Q&A sessions.", zh = "高年级电生理实验课程。我负责准备每次课的解题方案、课前调试实验设备、指导学生完成膜片钳记录与药物作用实验，并组织实验后的答疑讨论。" }
+    title = { en = "Teaching Assistant, NEURO 365L Neurobiology Lab", zh = "助教，NEURO 365L Neurobiology Lab", de = "Lehrassistenz, NEURO 365L Neurobiology Lab" }
+    org = { en = "Instructor: Prof. [Nace Golding](https://golding9.wixsite.com/website)", zh = "授课教师：[Nace Golding](https://golding9.wixsite.com/website) 教授", de = "Lehrveranstaltung von Prof. [Nace Golding](https://golding9.wixsite.com/website)" }
+    detail = { en = "An upper-division electrophysiology lab. I prepared solutions for each session, tested the equipment before class, guided students through patch-clamp recordings and drug-effect experiments, and ran post-lab Q&A sessions.", zh = "高年级电生理实验课程。我负责准备每次课的解题方案、课前调试实验设备、指导学生完成膜片钳记录与药物作用实验，并组织实验后的答疑讨论。", de = "Ein elektrophysiologisches Praktikum für fortgeschrittene Bachelorstudierende. Ich habe die Lösungen für jede Sitzung vorbereitet, die Geräte vor dem Kurs getestet, die Studierenden durch Patch-Clamp-Ableitungen und Experimente zu Wirkstoffeffekten begleitet und anschließende Fragestunden geleitet." }
 
 [[section]]
 id = "honors"
-title = { en = "Honors & Awards", zh = "荣誉与奖励" }
+title = { en = "Honors & Awards", zh = "荣誉与奖励", de = "Preise und Auszeichnungen" }
 
   [[section.entry]]
   start = "2025"

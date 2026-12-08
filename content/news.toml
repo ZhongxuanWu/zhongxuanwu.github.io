@@ -1,4 +1,5 @@
-# News, newest first. `date` is "YYYY-MM-DD" or "YYYY-MM".
+# News, newest first, in English (en), Chinese (zh), and German (de).
+# `date` is "YYYY-MM-DD" or "YYYY-MM".
 # The About page shows the first few items (home.news_limit in site.toml);
 # the News page shows all of them.
 
@@ -6,33 +7,40 @@
 date = "2026-12-07"
 en = "My homepage has a new look again, rebuilt from scratch as a lightweight static site without Jekyll."
 zh = "个人主页再次焕新：告别 Jekyll，从零重建为一个轻量的静态网站。"
+de = "Meine Homepage hat wieder ein neues Gesicht: von Grund auf neu gebaut als schlanke statische Website ohne Jekyll."
 
 [[item]]
 date = "2026-10-05"
 en = "Our paper “[Drift-diffusion dynamics of hippocampal replay](https://doi.org/10.1371/journal.pcbi.1014761)” was selected as the [cover of the September issue](https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i09) of *PLOS Computational Biology*!"
 zh = "我们的论文“[Drift-diffusion dynamics of hippocampal replay](https://doi.org/10.1371/journal.pcbi.1014761)”入选 *PLOS Computational Biology* [2026 年 9 月刊封面](https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i09)！"
+de = "Unser Artikel „[Drift-diffusion dynamics of hippocampal replay](https://doi.org/10.1371/journal.pcbi.1014761)“ wurde als [Titelbild der Septemberausgabe](https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i09) von *PLOS Computational Biology* ausgewählt!"
 
 [[item]]
 date = "2026-08-26"
 en = "Our paper “[Drift-diffusion dynamics of hippocampal replay](https://doi.org/10.1371/journal.pcbi.1014761)” was accepted for publication in *PLOS Computational Biology*!"
 zh = "我们的论文“[Drift-diffusion dynamics of hippocampal replay](https://doi.org/10.1371/journal.pcbi.1014761)”已被 *PLOS Computational Biology* 接收发表！"
+de = "Unser Artikel „[Drift-diffusion dynamics of hippocampal replay](https://doi.org/10.1371/journal.pcbi.1014761)“ wurde zur Veröffentlichung in *PLOS Computational Biology* angenommen!"
 
 [[item]]
 date = "2026-01-26"
 en = "My homepage got a new look, moving from [MinimalLight](https://github.com/yaoyao-liu/minimal-light) to [multi-language-al-folio](https://github.com/george-gca/multi-language-al-folio)."
 zh = "重新搭建个人主页，主题从 [MinimalLight](https://github.com/yaoyao-liu/minimal-light) 更换为 [multi-language-al-folio](https://github.com/george-gca/multi-language-al-folio)。"
+de = "Meine Homepage hat ein neues Gesicht bekommen und ist von [MinimalLight](https://github.com/yaoyao-liu/minimal-light) zu [multi-language-al-folio](https://github.com/george-gca/multi-language-al-folio) umgezogen."
 
 [[item]]
 date = "2025-11-17"
 en = "Presented my hippocampal replay project at the Society for Neuroscience Annual Meeting (SfN 2025)."
 zh = "在 2025 年美国神经科学学会年会（SfN 2025）上展示了海马重放项目。"
+de = "Ich habe mein Projekt zum Replay im Hippocampus auf der Jahrestagung der Society for Neuroscience (SfN 2025) vorgestellt."
 
 [[item]]
 date = "2025-10"
 en = "My homepage [zhongxuanwu.github.io](https://zhongxuanwu.github.io/) went live on GitHub Pages."
 zh = "个人主页 [zhongxuanwu.github.io](https://zhongxuanwu.github.io/) 在 GitHub Pages 上线。"
+de = "Meine Homepage [zhongxuanwu.github.io](https://zhongxuanwu.github.io/) ist auf GitHub Pages online gegangen."
 
 [[item]]
 date = "2025-04-26"
 en = "Presented my hippocampal replay project at the Natural Environments, Tasks, and Intelligence Workshop (NETI 2025)."
 zh = "在 2025 年 Natural Environments, Tasks, and Intelligence 研讨会（NETI 2025）上展示了海马重放项目。"
+de = "Ich habe mein Projekt zum Replay im Hippocampus auf dem Workshop „Natural Environments, Tasks, and Intelligence“ (NETI 2025) vorgestellt."

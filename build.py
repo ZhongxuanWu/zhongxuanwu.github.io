@@ -4,8 +4,8 @@
     python3 build.py            build the site into _site/
     python3 build.py --serve    build, then preview at http://localhost:8000
 
-Needs Python 3.11+ and nothing else. Every page is written in English (/) and
-Chinese (/zh/). All internal links are relative, so _site/ can be hosted under
+Needs Python 3.11+ and nothing else. Every page is written in English (/),
+Chinese (/zh/), and German (/de/). All internal links are relative, so _site/ can be hosted under
 any path or opened straight from disk.
 """
 
@@ -28,10 +28,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 CONTENT, ASSETS, OUT = ROOT / "content", ROOT / "assets", ROOT / "_site"
 
-LANGS = ("en", "zh")
-HTML_LANG = {"en": "en", "zh": "zh-CN"}
-OG_LOCALE = {"en": "en_US", "zh": "zh_CN"}
-PREFIX = {"en": "", "zh": "zh/"}
+LANGS = ("en", "zh", "de")
+HTML_LANG = {"en": "en", "zh": "zh-CN", "de": "de"}
+OG_LOCALE = {"en": "en_US", "zh": "zh_CN", "de": "de_DE"}
+PREFIX = {"en": "", "zh": "zh/", "de": "de/"}
 
 # Page key -> output folder, relative to the language root.
 ROUTES = {
@@ -43,7 +43,9 @@ ROUTES = {
     "news": "news/",
 }
 
-# Addresses used by the previous version of the site, so old links keep working.
+# Addresses used by the previous version of the site (English and Chinese only),
+# so old links keep working.
+LEGACY_LANGS = ("en", "zh")
 REDIRECTS = {
     "services/": "cv/",
     "projects/": "projects/research/",
@@ -55,11 +57,13 @@ REDIRECTS = {
 MONTHS = ["january", "february", "march", "april", "may", "june", "july",
           "august", "september", "october", "november", "december"]
 MONTHS_SHORT = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+MONATE = ["Jan.", "Feb.", "März", "Apr.", "Mai", "Juni", "Juli", "Aug.", "Sept.", "Okt.", "Nov.", "Dez."]
 
 # Inline icons (24×24). Stroke icons first, filled brand marks after.
 _STROKE = {
     "mail": '<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m4 7 8 6 8-6"/>',
-    "pin": '<path d="M19 10c0 5.5-7 11-7 11s-7-5.5-7-11a7 7 0 0 1 14 0Z"/><circle cx="12" cy="10" r="2.5"/>',
+    "globe": '<circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.3 2.4 3.5 5.2 3.5 8.5s-1.2 6.1-3.5 8.5M12 3.5C9.7 5.9 8.5 8.7 8.5 12s1.2 6.1 3.5 8.5"/>',
+    "check": '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
     "sun": '<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M2.5 12h2M19.5 12h2M4.6 19.4 6 18M18 6l1.4-1.4"/>',
     "moon": '<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/>',
     "system": '<circle cx="12" cy="12" r="8.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17Z" fill="currentColor" stroke="none"/>',
@@ -118,6 +122,8 @@ def fmt_date(s: str, lang: str) -> str:
     y, m, d = (parts + [0, 0])[:3]
     if lang == "zh":
         return f"{y}年{m}月{d}日" if d else f"{y}年{m}月" if m else f"{y}年"
+    if lang == "de":
+        return f"{d}. {MONATE[m - 1]} {y}" if d else f"{MONATE[m - 1]} {y}" if m else str(y)
     return f"{MONTHS_SHORT[m - 1]} {d}, {y}" if d else f"{MONTHS_SHORT[m - 1]} {y}" if m else str(y)
 
 
@@ -129,7 +135,11 @@ def fmt_range(start: str, end: str, lang: str, present: str) -> str:
         if len(bits) == 1:
             return bits[0], bits[0]
         y, m = bits[0], int(bits[1])
-        return (f"{y}.{m:02d}" if lang == "zh" else f"{MONTHS_SHORT[m - 1]} {y}"), y
+        if lang == "zh":
+            return f"{y}.{m:02d}", y
+        if lang == "de":
+            return f"{m:02d}/{y}", y
+        return f"{MONTHS_SHORT[m - 1]} {y}", y
 
     a, ay = part(start)
     b, by = part(end)
@@ -344,13 +354,26 @@ def nav(p: Page) -> str:
     </ul>"""
 
 
-def layout(p: Page, title: str, body: str, description: str | None = None, lang_target: str | None = None) -> str:
+def lang_picker(p: Page) -> str:
+    """A <details> menu listing every language by its own name; works without JS."""
+    def option(lg):
+        ui = p.site["ui"][lg]
+        href = p.page(p.key, lg) if p.key in ROUTES else p.href(PREFIX[lg])
+        current = ' aria-current="true"' if lg == p.lang else ""
+        return (f'<li><a href="{href}" hreflang="{HTML_LANG[lg]}" lang="{HTML_LANG[lg]}"{current}>'
+                f'<span>{esc(ui["lang_name"])}</span>{icon("check", "icon check")}</a></li>')
+
+    return f"""<details class="lang-picker">
+        <summary title="{esc(p.ui["lang_menu"])}"><span class="sr-only">{esc(p.ui["lang_menu"])}: </span>{icon("globe", "icon globe")}<span class="lang-code">{esc(p.ui["lang_short"])}</span>{icon("chevron", "icon chevron")}</summary>
+        <ul class="lang-menu">{"".join(option(lg) for lg in LANGS)}</ul>
+      </details>"""
+
+
+def layout(p: Page, title: str, body: str, description: str | None = None) -> str:
     ui, site, person = p.ui, p.site, p.site["person"]
     name = p.t(person["name"])
     full_title = name if p.key == "about" else f"{title} · {name}"
     description = description or ui["site_description"]
-    other = "zh" if p.lang == "en" else "en"
-    lang_href = lang_target if lang_target is not None else p.page(p.key, other)
     alternates = "".join(
         f'<link rel="alternate" hreflang="{HTML_LANG[lg]}" href="{p.absolute_url(PREFIX[lg] + ROUTES[p.key])}">'
         for lg in LANGS
@@ -397,7 +420,7 @@ def layout(p: Page, title: str, body: str, description: str | None = None, lang_
     {nav(p)}
     </nav>
     <div class="nav-tools">
-      <a class="lang-switch" href="{lang_href}" hreflang="{HTML_LANG[other]}" lang="{HTML_LANG[other]}" title="{esc(ui["lang_switch_label"])}">{esc(ui["lang_switch_short"])}</a>
+      {lang_picker(p)}
       <button class="icon-button theme-toggle" type="button" data-label-system="{esc(ui["theme_system"])}" data-label-light="{esc(ui["theme_light"])}" data-label-dark="{esc(ui["theme_dark"])}" aria-label="{esc(ui["theme_system"])}" title="{esc(ui["theme_system"])}">
         {icon("system", "icon i-system")}{icon("sun", "icon i-light")}{icon("moon", "icon i-dark")}
       </button>
@@ -452,20 +475,15 @@ def authors_html(p: Page, pub: dict, truncate: bool = False) -> str:
         return f'<span class="me">{n}</span>' if a["me"] else n
 
     names = [one(a) for a in pub["authors"]]
-    if p.lang == "zh":
-        join = lambda xs: ", ".join(xs)  # noqa: E731
-    else:
-        join = lambda xs: xs[0] if len(xs) == 1 else (  # noqa: E731
-            f"{xs[0]} and {xs[1]}" if len(xs) == 2 else ", ".join(xs[:-1]) + ", and " + xs[-1])
+    # The word before the last name: "A, B, and C" / "A, B und C" / "A, B, C".
+    last = {"en": " and " if len(names) == 2 else ", and ", "de": " und "}.get(p.lang, ", ")
+    full = names[0] if len(names) == 1 else ", ".join(names[:-1]) + last + names[-1]
     if not truncate or len(names) <= 4:
-        return join(names)
+        return full
     shown, rest = names[:3], names[3:]
-    if p.lang == "zh":
-        rest_html = ", " + ", ".join(rest)
-        tail = f' <button type="button" class="more-authors">{esc(p.fmt("more_authors", n=len(rest)))}</button>'
-    else:
-        rest_html = (", and " + rest[0]) if len(rest) == 1 else (", " + ", ".join(rest[:-1]) + ", and " + rest[-1])
-        tail = f', <button type="button" class="more-authors">{esc(p.fmt("more_authors", n=len(rest)))}</button>'
+    rest_html = ", " + ", ".join(rest[:-1]) + last + rest[-1]
+    lead = ", " if p.lang == "en" else " "
+    tail = f'{lead}<button type="button" class="more-authors">{esc(p.fmt("more_authors", n=len(rest)))}</button>'
     return (", ".join(shown) + f'<span class="authors-rest" hidden>{rest_html}</span>'
             f'<span class="authors-tail">{tail}</span>')
 
@@ -540,9 +558,8 @@ def inline_svg(p: Page, rel: str, title: str, labels: dict) -> str:
 
 def project(p: Page, proj: dict, labels: dict, heading: str = "h2") -> str:
     t = p.t
-    caption = t(proj.get("caption", ""))
     if proj.get("svg"):
-        media = f'<div class="plate-frame plate-svg">{inline_svg(p, proj["svg"], caption or t(proj["title"]), labels)}</div>'
+        media = f'<div class="plate-frame plate-svg">{inline_svg(p, proj["svg"], t(proj.get("alt", "")) or t(proj["title"]), labels)}</div>'
     elif proj.get("image"):
         src, alt = esc(p.asset("img/" + proj["image"])), esc(t(proj.get("alt", "")))
         if proj.get("link_image"):
@@ -553,7 +570,7 @@ def project(p: Page, proj: dict, labels: dict, heading: str = "h2") -> str:
                      f'<img src="{src}" alt="{alt}" loading="lazy"></a>')
     else:
         media = ""
-    figure = f'<figure class="plate">{media}{f"<figcaption>{esc(caption)}</figcaption>" if caption else ""}</figure>' if media else ""
+    figure = f'<figure class="plate">{media}</figure>' if media else ""
     meta = " · ".join(x for x in (p.inline(t(proj.get("status", ""))), esc(t(proj.get("people", "")))) if x)
     links = "".join(
         ext_link(link["url"], esc(t(link["label"])) + ' <span aria-hidden="true">↗</span>') for link in proj.get("links", [])
@@ -586,7 +603,6 @@ def render_about(p: Page) -> str:
         f'<li>{ext_link(person["scholar"], icon("scholar") + esc(ui["scholar"]))}</li>',
         f'<li>{ext_link(person["github"], icon("github") + esc(ui["github"]))}</li>',
         f'<li>{ext_link(person["linkedin"], icon("linkedin") + esc(ui["linkedin"]))}</li>',
-        f'<li class="contact-place">{icon("pin")}{esc(p.t(person["location"]))}</li>',
     ])
     selected = "\n".join(pub_selected(p, pub) for pub in p.data["pubs"] if pub["selected"])
     news = p.data["news"][: home.get("news_limit", 5)]
@@ -635,7 +651,7 @@ def render_publications(p: Page) -> str:
   <label class="filter-box">{icon("search")}<span class="sr-only">{esc(ui["filter_label"])}</span>
     <input id="pub-filter" type="search" autocomplete="off" spellcheck="false" placeholder="{esc(ui["filter_placeholder"])}">
   </label>
-  <p class="filter-status" aria-live="polite" data-all="{esc(ui["filter_all"])}" data-some="{esc(ui["filter_some"])}">{esc(p.fmt("filter_all", n=len(pubs)))}</p>
+  <p class="filter-status sr-only" aria-live="polite" data-some="{esc(ui["filter_some"])}"></p>
 </div>
 {groups_html}
 <p class="filter-empty" hidden>{esc(ui["filter_none"])}</p>"""
@@ -677,7 +693,7 @@ def render_cv(p: Page) -> str:
             inner.append('<ol class="cv-list">' + "".join(row(e) for e in g["entry"]) + "</ol>")
         sections.append(f'<section class="cv-section" id="{esc(s["id"])}" aria-labelledby="{esc(s["id"])}-h">'
                         f'{section_head(p.t(s["title"]), s["id"] + "-h")}{"".join(inner)}</section>')
-    body = page_head(p, ui["nav_cv"], f"<p>{esc(ui['cv_lead'])}</p>") + "\n" + "\n".join(sections)
+    body = page_head(p, ui["nav_cv"]) + "\n" + "\n".join(sections)
     return layout(p, ui["nav_cv"], body)
 
 
@@ -689,16 +705,17 @@ def render_news(p: Page) -> str:
 
 def render_404(data: dict) -> str:
     p = Page(data, "en", "not_found", absolute=True)
-    zh = data["site"]["ui"]["zh"]
+    texts = "\n".join(
+        f'  <p class="lead" lang="{HTML_LANG[lg]}">{esc(data["site"]["ui"][lg]["not_found_text"])}</p>' for lg in LANGS)
+    homes = json.dumps(["/" + PREFIX[lg] for lg in LANGS if PREFIX[lg]])
     body = f"""<section class="not-found">
   <p class="eyebrow">404</p>
   <h1>{esc(p.ui["not_found_title"])}</h1>
-  <p class="lead">{esc(p.ui["not_found_text"])}</p>
-  <p class="lead" lang="zh-CN">{esc(zh["not_found_text"])}</p>
+{texts}
   <p><a class="more-link" href="/">{esc(p.ui["not_found_link"])} <span aria-hidden="true">→</span></a></p>
 </section>
-<script>setTimeout(function(){{location.replace(location.pathname.indexOf('/zh/')===0?'/zh/':'/')}},3000)</script>"""
-    return layout(p, p.ui["not_found_title"], body, lang_target="/zh/")
+<script>setTimeout(function(){{var h={homes}.filter(function(x){{return location.pathname.indexOf(x)===0}})[0];location.replace(h||'/')}},3000)</script>"""
+    return layout(p, p.ui["not_found_title"], body)
 
 
 def redirect_page(target: str, canonical: str) -> str:
@@ -754,6 +771,8 @@ def build() -> list[str]:
             p = Page(data, lang, key)
             write(p.path + "index.html", render(p))
             pages.append(p.path)
+        if lang not in LEGACY_LANGS:
+            continue
         for old, new in REDIRECTS.items():
             src = PREFIX[lang] + old.format(lang=lang)
             dummy = Page(data, lang, "about")

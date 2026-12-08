@@ -2,26 +2,30 @@
 #
 # Each project can show a picture: `image` (a file in assets/img/, opens in a
 # lightbox) or `svg` (an SVG in assets/img/ drawn inline so it uses the site fonts).
-# `id` is the anchor, e.g. /projects/research/#hippocampal_replay.
+# `alt` describes the picture for screen readers. `id` is the anchor,
+# e.g. /projects/research/#hippocampal_replay.
 
 [research]
-title = { en = "Research", zh = "研究" }
+title = { en = "Research", zh = "研究", de = "Forschung" }
 lead.en = '''
 My overarching goal is to understand biological intelligence scientifically. I study how neural populations support memory, inference, and adaptive behavior. My approach is hypothesis-driven: I formalize competing ideas as interpretable statistical or computational models, then ask which one the neural data support.
 '''
 lead.zh = '''
 我的长期目标是以科学的方式理解生物智能。我研究神经群体活动如何支持记忆、推断与适应性行为。我的研究以假设为导向：把相互竞争的理论形式化为可解释的统计或计算模型，再让神经数据来检验哪一种更符合事实。
 '''
+lead.de = '''
+Mein übergeordnetes Ziel ist es, biologische Intelligenz wissenschaftlich zu verstehen. Ich untersuche, wie neuronale Populationen Gedächtnis, Inferenz und adaptives Verhalten ermöglichen. Dabei gehe ich hypothesengeleitet vor: Ich formalisiere konkurrierende Ideen als interpretierbare statistische oder computationale Modelle und prüfe dann, welche davon die neuronalen Daten stützen.
+'''
 
 
   [[research.project]]
   id = "hippocampal_replay"
-  title = { en = "Drift-diffusion dynamics of hippocampal replay", zh = "海马重放的漂移–扩散动力学" }
-  tags = { en = "Hippocampus · Memory · Switching state-space models", zh = "海马 · 记忆 · 切换状态空间模型" }
-  status = { en = "*PLOS Computational Biology*, 2026 · issue cover", zh = "*PLOS Computational Biology*，2026 · 当期封面" }
-  people = { en = "With Xue-Xin Wei", zh = "合作者：Xue-Xin Wei" }
+  title = { en = "Drift-diffusion dynamics of hippocampal replay", zh = "海马重放的漂移–扩散动力学", de = "Drift-Diffusions-Dynamik des Replays im Hippocampus" }
+  tags = { en = "Hippocampus · Memory · Switching state-space models", zh = "海马 · 记忆 · 切换状态空间模型", de = "Hippocampus · Gedächtnis · Switching-Zustandsraummodelle" }
+  status = { en = "*PLOS Computational Biology*, 2026 · issue cover", zh = "*PLOS Computational Biology*，2026 · 当期封面", de = "*PLOS Computational Biology*, 2026 · Titelbild" }
+  people = { en = "With Xue-Xin Wei", zh = "合作者：Xue-Xin Wei", de = "Mit Xue-Xin Wei" }
   image = "pubs/replay.webp"
-  alt = { en = "Figure from the paper: a switching model with drift-diffusion, stationary, and uniform dynamics, applied to replay events", zh = "论文插图：包含漂移–扩散、静止与均匀三种动力学的切换模型及其在重放事件上的应用" }
+  alt = { en = "Figure from the paper: a switching model with drift-diffusion, stationary, and uniform dynamics, applied to replay events", zh = "论文插图：包含漂移–扩散、静止与均匀三种动力学的切换模型及其在重放事件上的应用", de = "Abbildung aus dem Artikel: ein Switching-Modell mit Drift-Diffusions-, stationärer und gleichverteilter Dynamik, angewandt auf Replay-Ereignisse" }
   summary.en = '''
 During sharp-wave ripples, hippocampal place cells can replay trajectories through space, but what happens within these events is remarkably diverse. We developed a switching hidden Markov model that infers, moment by moment, whether the represented position is drifting and diffusing, holding still, or jumping, while estimating the speed and precision of replay.
 
@@ -32,58 +36,73 @@ In rat CA1 recordings, many events carried trajectories far faster than running.
 
 在大鼠 CA1 记录中，许多事件包含远快于真实奔跑速度的轨迹；经典的序列重放服从漂移–扩散动力学，而非纯粹的布朗运动；长序列在获得空间经验之前（即“预演”，preplay）也明显弱于之后。
 '''
+  summary.de = '''
+Während Sharp-Wave-Ripples können Ortszellen im Hippocampus Wege durch den Raum erneut abspielen („Replay“), doch was innerhalb dieser Ereignisse geschieht, ist bemerkenswert vielfältig. Wir haben ein Switching-Hidden-Markov-Modell entwickelt, das Moment für Moment erschließt, ob die repräsentierte Position driftet und diffundiert, stillsteht oder springt, und dabei Geschwindigkeit und Präzision des Replays schätzt.
+
+In Ableitungen aus der CA1-Region von Ratten enthielten viele Ereignisse Trajektorien, die weit schneller waren als echtes Laufen. Klassisches sequenzielles Replay folgte einer Drift-Diffusions-Dynamik statt reiner Brownscher Bewegung, und lange Sequenzen waren vor der räumlichen Erfahrung („Preplay“) deutlich schwächer als danach.
+'''
   links = [
-    { label = { en = "Paper", zh = "论文" }, url = "https://doi.org/10.1371/journal.pcbi.1014761" },
-    { label = { en = "Code", zh = "代码" }, url = "https://github.com/ZhongxuanWu/ReplaySwitchingHMM" },
-    { label = { en = "Issue cover", zh = "期刊封面" }, url = "https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i09" },
+    { label = { en = "Paper", zh = "论文", de = "Artikel" }, url = "https://doi.org/10.1371/journal.pcbi.1014761" },
+    { label = { en = "Code", zh = "代码", de = "Code" }, url = "https://github.com/ZhongxuanWu/ReplaySwitchingHMM" },
+    { label = { en = "Issue cover", zh = "期刊封面", de = "Titelbild" }, url = "https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i09" },
   ]
 
   [[research.project]]
   id = "fef_dv"
-  title = { en = "Single-trial dynamics of perceptual decisions", zh = "知觉决策的单试次动力学" }
-  tags = { en = "Primate frontal eye field · Decision-making · Neuropixels", zh = "灵长类额叶眼区 · 决策 · Neuropixels" }
-  status = { en = "Ongoing · VSS 2026", zh = "进行中 · VSS 2026" }
-  people = { en = "With Hiroichi Yoshida, Eyal Seidemann, and Xue-Xin Wei", zh = "合作者：Hiroichi Yoshida、Eyal Seidemann、Xue-Xin Wei" }
+  title = { en = "Single-trial dynamics of perceptual decisions", zh = "知觉决策的单试次动力学", de = "Einzeltrial-Dynamik perzeptueller Entscheidungen" }
+  tags = { en = "Primate frontal eye field · Decision-making · Neuropixels", zh = "灵长类额叶眼区 · 决策 · Neuropixels", de = "Frontales Augenfeld bei Primaten · Entscheidungsfindung · Neuropixels" }
+  status = { en = "Ongoing · VSS 2026", zh = "进行中 · VSS 2026", de = "Laufend · VSS 2026" }
+  people = { en = "With Hiroichi Yoshida, Eyal Seidemann, and Xue-Xin Wei", zh = "合作者：Hiroichi Yoshida、Eyal Seidemann、Xue-Xin Wei", de = "Mit Hiroichi Yoshida, Eyal Seidemann und Xue-Xin Wei" }
   svg = "research/ramp-step.svg"
-  caption = { en = "Ramping and stepping can produce the same trial-averaged response. Only single trials can tell them apart.", zh = "爬升与跳变可以产生相同的试次平均响应，只有单试次数据才能区分二者。" }
+  alt = { en = "Sketch: noisy single trials that either ramp or step, both averaging to the same straight line", zh = "示意图：逐渐爬升或突然跳变的单试次活动，平均后得到同一条直线", de = "Skizze: verrauschte Einzeltrials, die entweder ansteigen oder springen und gemittelt dieselbe Gerade ergeben" }
   summary.en = '''
-When a monkey judges a briefly flashed visual stimulus, does decision-related activity in the frontal eye field (FEF) ramp up gradually or jump between discrete states? Working with single-trial Neuropixels recordings in collaboration with the Seidemann Lab, we cast these competing hypotheses as state-space models and let the neural evidence decide between them.
+When a monkey judges a briefly flashed visual stimulus, does decision-related activity in the frontal eye field (FEF) ramp up gradually or jump between discrete states? Ramping and stepping can produce the same trial-averaged response; only single trials can tell them apart. Working with Neuropixels recordings in collaboration with the Seidemann Lab, we cast these competing hypotheses as state-space models and let the single-trial neural evidence decide between them.
 
 We also fit data-constrained recurrent neural networks that treat FEF as a dynamical system, to understand how its population activity evolves over the course of a decision.
 '''
   summary.zh = '''
-当猕猴对一个短暂呈现的视觉刺激作出判断时，额叶眼区（FEF）中与决策相关的活动是逐渐爬升（ramping），还是在离散状态之间跳变（stepping）？我们与 Seidemann 实验室合作，利用单试次 Neuropixels 记录，把这两种假设形式化为状态空间模型，让神经数据来裁决。
+当猕猴对一个短暂呈现的视觉刺激作出判断时，额叶眼区（FEF）中与决策相关的活动是逐渐爬升（ramping），还是在离散状态之间跳变（stepping）？爬升与跳变可以产生相同的试次平均响应，只有单试次数据才能区分二者。我们与 Seidemann 实验室合作，利用 Neuropixels 记录，把这两种假设形式化为状态空间模型，让单试次神经数据来裁决。
 
 我们还使用受数据约束的循环神经网络，把 FEF 视为一个动力系统，研究其群体活动在决策过程中如何演化。
+'''
+  summary.de = '''
+Wenn ein Affe einen kurz eingeblendeten visuellen Reiz beurteilt: Steigt die entscheidungsbezogene Aktivität im frontalen Augenfeld (FEF) allmählich an (Ramping), oder springt sie zwischen diskreten Zuständen (Stepping)? Beide Verläufe können dieselbe über Trials gemittelte Antwort erzeugen; erst einzelne Trials können sie unterscheiden. In Zusammenarbeit mit dem Seidemann Lab formulieren wir diese konkurrierenden Hypothesen anhand von Neuropixels-Ableitungen als Zustandsraummodelle und lassen die neuronale Evidenz auf Einzeltrial-Ebene entscheiden.
+
+Außerdem trainieren wir datengestützte rekurrente neuronale Netze, die das FEF als dynamisches System behandeln, um zu verstehen, wie sich seine Populationsaktivität im Verlauf einer Entscheidung entwickelt.
 '''
 
   [[research.project]]
   id = "manifold"
-  title = { en = "Identifiable models of neural representations", zh = "神经表征的可辨识模型" }
-  tags = { en = "Latent-variable models · Representational geometry", zh = "潜变量模型 · 表征几何" }
-  status = { en = "Ongoing · SfN 2024", zh = "进行中 · SfN 2024" }
-  people = { en = "With Xue-Xin Wei", zh = "合作者：Xue-Xin Wei" }
+  title = { en = "Identifiable models of neural representations", zh = "神经表征的可辨识模型", de = "Identifizierbare Modelle neuronaler Repräsentationen" }
+  tags = { en = "Latent-variable models · Representational geometry", zh = "潜变量模型 · 表征几何", de = "Modelle mit latenten Variablen · Repräsentationsgeometrie" }
+  status = { en = "Ongoing · SfN 2024", zh = "进行中 · SfN 2024", de = "Laufend · SfN 2024" }
+  people = { en = "With Xue-Xin Wei", zh = "合作者：Xue-Xin Wei", de = "Mit Xue-Xin Wei" }
   svg = "research/latent-ring.svg"
-  caption = { en = "From population spiking to a low-dimensional latent structure.", zh = "从神经群体放电到低维潜在结构。" }
+  alt = { en = "Sketch: a model maps a spike raster onto points on a ring", zh = "示意图：模型把放电栅格图映射为环上的点", de = "Skizze: ein Modell bildet ein Spike-Raster auf Punkte auf einem Ring ab" }
   summary.en = '''
-Recovering the latent structure hidden in neural population activity is central to systems neuroscience, yet many latent-variable models give answers that shift from one fit to the next. Building on [pi-VAE](https://arxiv.org/abs/2011.04798), I am developing identifiable nonlinear latent-variable models that robustly recover neural representations and their dynamics.
+Recovering the latent structure hidden in neural population activity is central to systems neuroscience, yet many latent-variable models give answers that shift from one fit to the next. Building on [pi-VAE](https://arxiv.org/abs/2011.04798), I am developing identifiable nonlinear latent-variable models that map population spiking onto a low-dimensional latent structure, robustly recovering neural representations and their dynamics.
 
 I use these models to compare biological and artificial systems, for example grid cells in brains and in trained networks, or visual cortex and vision models.
 '''
   summary.zh = '''
-恢复隐藏在神经群体活动中的潜在结构是系统神经科学的核心问题，但许多潜变量模型每次拟合给出的答案并不一致。在 [pi-VAE](https://arxiv.org/abs/2011.04798) 的基础上，我正在发展可辨识的非线性潜变量模型，以稳健地恢复神经表征及其动力学。
+恢复隐藏在神经群体活动中的潜在结构是系统神经科学的核心问题，但许多潜变量模型每次拟合给出的答案并不一致。在 [pi-VAE](https://arxiv.org/abs/2011.04798) 的基础上，我正在发展可辨识的非线性潜变量模型，把神经群体放电映射到低维潜在结构，从而稳健地恢复神经表征及其动力学。
 
 我用这些模型比较生物与人工系统，例如大脑与训练后网络中的网格细胞，以及视觉皮层与视觉模型。
+'''
+  summary.de = '''
+Die latente Struktur in neuronaler Populationsaktivität freizulegen, ist eine Kernaufgabe der Systemneurowissenschaft, doch viele Modelle mit latenten Variablen liefern von Anpassung zu Anpassung unterschiedliche Antworten. Aufbauend auf [pi-VAE](https://arxiv.org/abs/2011.04798) entwickle ich identifizierbare nichtlineare Modelle mit latenten Variablen, die die Spike-Aktivität neuronaler Populationen auf eine niedrigdimensionale latente Struktur abbilden und so neuronale Repräsentationen und ihre Dynamik robust rekonstruieren.
+
+Mit diesen Modellen vergleiche ich biologische und künstliche Systeme, etwa Gitterzellen im Gehirn und in trainierten Netzen oder den visuellen Kortex und Modelle des maschinellen Sehens.
 '''
 
   [[research.project]]
   id = "pfc_md"
-  title = { en = "Rapid context inference in a thalamocortical model", zh = "丘脑–皮层模型中的快速情境推断" }
-  tags = { en = "Prefrontal–thalamic circuits · Continual learning · RNNs", zh = "前额叶–丘脑环路 · 持续学习 · 循环神经网络" }
-  status = { en = "*Nature Communications*, 2024", zh = "*Nature Communications*，2024" }
-  people = { en = "With Wei-Long Zheng, Ali Hummos, Guangyu Robert Yang, and Michael Halassa at MIT", zh = "合作者：Wei-Long Zheng、Ali Hummos、Guangyu Robert Yang、Michael Halassa（MIT）" }
+  title = { en = "Rapid context inference in a thalamocortical model", zh = "丘脑–皮层模型中的快速情境推断", de = "Schnelle Kontextinferenz in einem thalamokortikalen Modell" }
+  tags = { en = "Prefrontal–thalamic circuits · Continual learning · RNNs", zh = "前额叶–丘脑环路 · 持续学习 · 循环神经网络", de = "Präfrontal-thalamische Schaltkreise · Kontinuierliches Lernen · RNNs" }
+  status = { en = "*Nature Communications*, 2024", zh = "*Nature Communications*，2024", de = "*Nature Communications*, 2024" }
+  people = { en = "With Wei-Long Zheng, Ali Hummos, Guangyu Robert Yang, and Michael Halassa at MIT", zh = "合作者：Wei-Long Zheng、Ali Hummos、Guangyu Robert Yang、Michael Halassa（MIT）", de = "Mit Wei-Long Zheng, Ali Hummos, Guangyu Robert Yang und Michael Halassa am MIT" }
   image = "pubs/pfcmd.webp"
-  alt = { en = "Figure from the paper: the PFC–MD network model and its performance across tasks", zh = "论文插图：PFC–MD 网络模型及其在多个任务上的表现" }
+  alt = { en = "Figure from the paper: the PFC–MD network model and its performance across tasks", zh = "论文插图：PFC–MD 网络模型及其在多个任务上的表现", de = "Abbildung aus dem Artikel: das PFC-MD-Netzwerkmodell und seine Leistung über mehrere Aufgaben" }
   summary.en = '''
 As an undergraduate intern at MIT, I worked on a recurrent neural network model of the interplay between prefrontal cortex (PFC) and mediodorsal thalamus (MD). With a biologically plausible plasticity rule, reciprocal PFC–MD connections let the network rapidly infer which context it is in and set up new contexts for new tasks.
 
@@ -94,27 +113,35 @@ The model performed well across cognitive tasks used in rodent, monkey, and huma
 
 该模型在啮齿类、猴类和人类研究常用的多种认知任务上表现良好，并在依次学习这些任务时缓解了灾难性遗忘。
 '''
+  summary.de = '''
+Während eines Forschungspraktikums am MIT habe ich an einem rekurrenten neuronalen Netz gearbeitet, das das Zusammenspiel von präfrontalem Kortex (PFC) und mediodorsalem Thalamus (MD) modelliert. Mit einer biologisch plausiblen Plastizitätsregel erlauben die wechselseitigen PFC-MD-Verbindungen dem Netz, rasch zu erschließen, in welchem Kontext es sich befindet, und für neue Aufgaben neue Kontexte anzulegen.
+
+Das Modell schnitt bei kognitiven Aufgaben aus Studien an Nagetieren, Affen und Menschen gut ab und milderte katastrophales Vergessen, wenn es diese Aufgaben nacheinander lernte.
+'''
   links = [
-    { label = { en = "Paper", zh = "论文" }, url = "https://doi.org/10.1038/s41467-024-52289-3" },
-    { label = { en = "Code", zh = "代码" }, url = "https://github.com/weilongzheng/PFC_MD_Modeling" },
+    { label = { en = "Paper", zh = "论文", de = "Artikel" }, url = "https://doi.org/10.1038/s41467-024-52289-3" },
+    { label = { en = "Code", zh = "代码", de = "Code" }, url = "https://github.com/weilongzheng/PFC_MD_Modeling" },
   ]
 
   [[research.project]]
   id = "gaze_driving"
-  title = { en = "Human gaze in simulated driving", zh = "模拟驾驶中的人类注视" }
-  tags = { en = "Active vision · Human behavior", zh = "主动视觉 · 人类行为" }
-  status = { en = "IEEE ICVES 2025", zh = "IEEE ICVES 2025" }
-  people = { en = "With Haoji Liu, Mary Hayhoe, Junmin Wang, and colleagues", zh = "合作者：Haoji Liu、Mary Hayhoe、Junmin Wang 等" }
+  title = { en = "Human gaze in simulated driving", zh = "模拟驾驶中的人类注视", de = "Blickverhalten beim simulierten Autofahren" }
+  tags = { en = "Active vision · Human behavior", zh = "主动视觉 · 人类行为", de = "Aktives Sehen · Menschliches Verhalten" }
+  status = "IEEE ICVES 2025"
+  people = { en = "With Haoji Liu, Mary Hayhoe, Junmin Wang, and colleagues", zh = "合作者：Haoji Liu、Mary Hayhoe、Junmin Wang 等", de = "Mit Haoji Liu, Mary Hayhoe, Junmin Wang und weiteren" }
   image = "research/gaze-driving.webp"
-  alt = { en = "Gaze heatmaps over repeated laps of a simulated driving route", zh = "模拟驾驶路线多圈重复中的注视热图" }
+  alt = { en = "Gaze heatmaps over repeated laps of a simulated driving route", zh = "模拟驾驶路线多圈重复中的注视热图", de = "Blick-Heatmaps über wiederholte Runden einer simulierten Fahrstrecke" }
   summary.en = '''
 A collaborative study of where people look while driving in a simulator: how gaze shifts as a route becomes familiar, and how it varies across scenarios and individuals.
 '''
   summary.zh = '''
 一项合作研究，考察人们在驾驶模拟器中看向哪里：随着路线逐渐熟悉，注视如何变化，以及它在不同场景与个体之间有何差异。
 '''
+  summary.de = '''
+Eine Kooperationsstudie dazu, wohin Menschen beim Fahren im Simulator schauen: wie sich der Blick verändert, wenn eine Strecke vertraut wird, und wie er zwischen Szenarien und Personen variiert.
+'''
 
-# Chinese labels for the text inside the two research SVGs.
+# Translated labels for the text inside the two research SVGs.
 [research.svg_labels.zh]
 "Ramping" = "爬升"
 "Stepping" = "跳变"
@@ -129,18 +156,33 @@ A collaborative study of where people look while driving in a simulator: how gaz
 "latent angle" = "潜在角度"
 "low-dimensional" = "低维"
 
+[research.svg_labels.de]
+"Ramping" = "Anstieg"
+"Stepping" = "Sprung"
+"time" = "Zeit"
+"decision variable" = "Entscheidungsvariable"
+"single trials" = "Einzeltrials"
+"trial average" = "Mittelwert"
+"Neural activity" = "Neuronale Aktivität"
+"neurons × time" = "Neuronen × Zeit"
+"model" = "Modell"
+"Latent structure" = "Latente Struktur"
+"latent angle" = "latenter Winkel"
+"low-dimensional" = "niedrigdimensional"
+
 [fun]
-title = { en = "Fun", zh = "趣味" }
+title = { en = "Fun", zh = "趣味", de = "Nebenprojekte" }
 lead.en = "Side projects I build out of curiosity: small, playful, and occasionally useful."
 lead.zh = "出于好奇心做的一些业余项目：小巧、好玩，偶尔也有点用。"
+lead.de = "Was ich aus Neugier baue: klein, verspielt und gelegentlich nützlich."
 
   [[fun.project]]
   id = "rank-ai-capacity"
   title = "Rank AI Capacity"
-  tags = { en = "Web app · Crowd forecasting · 16 languages", zh = "网页应用 · 群体预测 · 16 种语言" }
+  tags = { en = "Web app · Crowd forecasting · 16 languages", zh = "网页应用 · 群体预测 · 16 种语言", de = "Web-App · Crowd-Prognosen · 16 Sprachen" }
   image = "fun/rank-ai-capacity.webp"
   link_image = "https://zhongxuanwu.github.io/rank-ai-capacity/"
-  alt = { en = "The Rank AI Capacity voting page: two future AI capabilities side by side", zh = "Rank AI Capacity 投票页面：两项未来 AI 能力并排展示" }
+  alt = { en = "The Rank AI Capacity voting page: two future AI capabilities side by side", zh = "Rank AI Capacity 投票页面：两项未来 AI 能力并排展示", de = "Die Abstimmungsseite von Rank AI Capacity: zwei zukünftige KI-Fähigkeiten nebeneinander" }
   summary.en = '''
 Which will AI manage first: reconstructing lost historical texts, or deducing cryptographic keys from pseudo-random mechanisms? Rank AI Capacity turns questions like this into a quick game. Each round puts two future capabilities side by side and asks which you expect sooner. Every vote feeds a Bradley–Terry model that ranks all 250 capabilities on a public leaderboard.
 
@@ -151,8 +193,13 @@ AI 会先做到哪一件事：复原失传的历史文献，还是从伪随机�
 
 这些能力按难度从“近在眼前”一路排到“原理上不可能”，排行榜还会对比大家给出的排序与我自己对难度的预判。网站本身是纯静态页面，投票由一个小巧的 Cloudflare Worker 处理，支持 16 种语言。欢迎来玩，这里没有标准答案。
 '''
+  summary.de = '''
+Was schafft KI zuerst: verlorene historische Texte rekonstruieren oder kryptografische Schlüssel aus Pseudozufallsmechanismen ableiten? Rank AI Capacity macht aus solchen Fragen ein kurzes Spiel. Jede Runde stellt zwei zukünftige Fähigkeiten nebeneinander und fragt, welche Sie früher erwarten. Jede Stimme fließt in ein Bradley-Terry-Modell, das alle 250 Fähigkeiten in einer öffentlichen Rangliste ordnet.
+
+Die Fähigkeiten reichen von „unmittelbar bevorstehend“ bis „prinzipiell unmöglich“, und die Rangliste zeigt, wie die Reihenfolge der Crowd im Vergleich zu meinen eigenen Einschätzungen der Schwierigkeit ausfällt. Die Seite läuft als schlichte statische Website mit einem winzigen Cloudflare Worker für die Stimmen, in 16 Sprachen. Probieren Sie es aus – es gibt keine richtigen Antworten.
+'''
   links = [
-    { label = { en = "Cast a vote", zh = "去投票" }, url = "https://zhongxuanwu.github.io/rank-ai-capacity/" },
-    { label = { en = "Leaderboard", zh = "排行榜" }, url = "https://zhongxuanwu.github.io/rank-ai-capacity/leaderboard.html" },
-    { label = { en = "Source code", zh = "源代码" }, url = "https://github.com/ZhongxuanWu/rank-ai-capacity" },
+    { label = { en = "Cast a vote", zh = "去投票", de = "Abstimmen" }, url = "https://zhongxuanwu.github.io/rank-ai-capacity/" },
+    { label = { en = "Leaderboard", zh = "排行榜", de = "Rangliste" }, url = "https://zhongxuanwu.github.io/rank-ai-capacity/leaderboard.html" },
+    { label = { en = "Source code", zh = "源代码", de = "Quellcode" }, url = "https://github.com/ZhongxuanWu/rank-ai-capacity" },
   ]
