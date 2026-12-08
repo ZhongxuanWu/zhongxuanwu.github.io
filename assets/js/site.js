@@ -50,6 +50,20 @@
   });
   matchMedia("(min-width: 761px)").addEventListener("change", (e) => e.matches && setMenu(false));
 
+  // Language picker: a <details> menu; close it on an outside click or Escape.
+  const picker = $(".lang-picker");
+  if (picker) {
+    document.addEventListener("click", (e) => {
+      if (picker.open && !picker.contains(e.target)) picker.open = false;
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && picker.open) {
+        picker.open = false;
+        $("summary", picker).focus();
+      }
+    });
+  }
+
   // Reading progress and back-to-top button.
   const bar = $(".progress span");
   const toTop = $(".to-top");
@@ -109,9 +123,8 @@
         if (match) shown += 1;
       });
       groups.forEach((g) => (g.hidden = !g.querySelector("[data-search]:not([hidden])")));
-      status.textContent = terms.length
-        ? fill(status.dataset.some, { k: shown, n: rows.length })
-        : fill(status.dataset.all, { n: rows.length });
+      // Read out by screen readers only; nothing is shown on screen.
+      status.textContent = terms.length ? fill(status.dataset.some, { k: shown, n: rows.length }) : "";
       empty.hidden = shown > 0;
     };
     const initial = new URLSearchParams(location.search).get("q");
