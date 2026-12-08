@@ -69,12 +69,23 @@
 <article class="project" id="rank-ai-capacity">
   <figure class="plate"><a class="plate-frame plate-shot" href="https://zhongxuanwu.github.io/rank-ai-capacity/" target="_blank" rel="noopener"><img src="../../assets/img/fun/rank-ai-capacity.webp" alt="The Rank AI Capacity voting page: two future AI capabilities side by side" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">Web app · Crowd forecasting · 16 languages</p>
+    <p class="eyebrow">Web app · Crowd forecasting</p>
     <h2 class="project-title">Rank AI Capacity</h2>
     
     <div class="prose"><p>Which will AI manage first: reconstructing lost historical texts, or deducing cryptographic keys from pseudo-random mechanisms? Rank AI Capacity turns questions like this into a quick game. Each round puts two future capabilities side by side and asks which you expect sooner. Every vote feeds a Bradley–Terry model that ranks all 250 capabilities on a public leaderboard.</p>
 <p>The capabilities climb a ladder from “imminent” to “impossible in principle,” and the leaderboard shows how the crowd’s ordering compares with my own guesses about difficulty. It runs as a plain static site with a tiny Cloudflare Worker for the votes, in 16 languages. Have a go; there are no right answers.</p></div>
     <p class="project-links"><a href="https://zhongxuanwu.github.io/rank-ai-capacity/" target="_blank" rel="noopener">Cast a vote <span aria-hidden="true">↗</span></a><a href="https://zhongxuanwu.github.io/rank-ai-capacity/leaderboard.html" target="_blank" rel="noopener">Leaderboard <span aria-hidden="true">↗</span></a><a href="https://github.com/ZhongxuanWu/rank-ai-capacity" target="_blank" rel="noopener">Source code <span aria-hidden="true">↗</span></a></p>
+  </div>
+</article>
+<article class="project" id="zotero-mcp">
+  <figure class="plate"><a class="plate-frame plate-shot" href="https://github.com/ZhongxuanWu/zotero-mcp" target="_blank" rel="noopener"><img src="../../assets/img/fun/zotero-mcp.webp" alt="The zotero-mcp thumbnail: a stack of papers marked with a red Z, linked to a chat bubble" loading="lazy"></a></figure>
+  <div class="project-body">
+    <p class="eyebrow">MCP server · Research tools</p>
+    <h2 class="project-title">zotero-mcp</h2>
+    
+    <div class="prose"><p>My paper library lives in Zotero, and I wanted the AI agents I work with to be able to look things up in it. zotero-mcp is a small server that speaks the Model Context Protocol (MCP), so tools like Claude Code or Codex CLI can browse my collections, search for papers, pull up an item’s details, and read the PDF text Zotero has already indexed. It was inspired by <a href="https://github.com/yilewang/llm-for-zotero" target="_blank" rel="noopener">llm-for-zotero</a>: that project brings LLMs into Zotero, and this one brings Zotero into LLMs.</p>
+<p>It runs locally and is strictly read-only, working from the synced copy of your library through Zotero’s Web API rather than the database on your computer. You can focus it on a single collection to keep the model on topic, or point it at a public library without any API key. I’m sharing it as a small experiment for anyone who wants to try the idea or build on it, so expect a few bugs and rough edges: it hasn’t been through real-world use yet.</p></div>
+    <p class="project-links"><a href="https://github.com/ZhongxuanWu/zotero-mcp" target="_blank" rel="noopener">Source code <span aria-hidden="true">↗</span></a></p>
   </div>
 </article>
 </div>

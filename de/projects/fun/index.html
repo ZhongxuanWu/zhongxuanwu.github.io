@@ -69,12 +69,23 @@
 <article class="project" id="rank-ai-capacity">
   <figure class="plate"><a class="plate-frame plate-shot" href="https://zhongxuanwu.github.io/rank-ai-capacity/" target="_blank" rel="noopener"><img src="../../../assets/img/fun/rank-ai-capacity.webp" alt="Die Abstimmungsseite von Rank AI Capacity: zwei zukünftige KI-Fähigkeiten nebeneinander" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">Web-App · Crowd-Prognosen · 16 Sprachen</p>
+    <p class="eyebrow">Web-App · Crowd-Prognosen</p>
     <h2 class="project-title">Rank AI Capacity</h2>
     
     <div class="prose"><p>Was schafft KI zuerst: verlorene historische Texte rekonstruieren oder kryptografische Schlüssel aus Pseudozufallsmechanismen ableiten? Rank AI Capacity macht aus solchen Fragen ein kurzes Spiel. Jede Runde stellt zwei zukünftige Fähigkeiten nebeneinander und fragt, welche Sie früher erwarten. Jede Stimme fließt in ein Bradley-Terry-Modell, das alle 250 Fähigkeiten in einer öffentlichen Rangliste ordnet.</p>
 <p>Die Fähigkeiten reichen von „unmittelbar bevorstehend“ bis „prinzipiell unmöglich“, und die Rangliste zeigt, wie die Reihenfolge der Crowd im Vergleich zu meinen eigenen Einschätzungen der Schwierigkeit ausfällt. Die Seite läuft als schlichte statische Website mit einem winzigen Cloudflare Worker für die Stimmen, in 16 Sprachen. Probieren Sie es aus – es gibt keine richtigen Antworten.</p></div>
     <p class="project-links"><a href="https://zhongxuanwu.github.io/rank-ai-capacity/" target="_blank" rel="noopener">Abstimmen <span aria-hidden="true">↗</span></a><a href="https://zhongxuanwu.github.io/rank-ai-capacity/leaderboard.html" target="_blank" rel="noopener">Rangliste <span aria-hidden="true">↗</span></a><a href="https://github.com/ZhongxuanWu/rank-ai-capacity" target="_blank" rel="noopener">Quellcode <span aria-hidden="true">↗</span></a></p>
+  </div>
+</article>
+<article class="project" id="zotero-mcp">
+  <figure class="plate"><a class="plate-frame plate-shot" href="https://github.com/ZhongxuanWu/zotero-mcp" target="_blank" rel="noopener"><img src="../../../assets/img/fun/zotero-mcp.webp" alt="Das Vorschaubild von zotero-mcp: ein Stapel Artikel mit einem roten Z, verbunden mit einer Sprechblase" loading="lazy"></a></figure>
+  <div class="project-body">
+    <p class="eyebrow">MCP-Server · Forschungswerkzeuge</p>
+    <h2 class="project-title">zotero-mcp</h2>
+    
+    <div class="prose"><p>Meine Literatursammlung liegt in Zotero, und ich wollte, dass die KI-Agenten, mit denen ich arbeite, dort ebenfalls nachschlagen können. zotero-mcp ist ein kleiner Server für das Model Context Protocol (MCP), über den Werkzeuge wie Claude Code oder Codex CLI meine Sammlungen durchstöbern, nach Artikeln suchen, die Details eines Eintrags abrufen und den PDF-Text lesen können, den Zotero bereits indexiert hat. Inspiriert wurde das Projekt von <a href="https://github.com/yilewang/llm-for-zotero" target="_blank" rel="noopener">llm-for-zotero</a>: Jenes bringt LLMs in Zotero, dieses bringt Zotero in LLMs.</p>
+<p>Der Server läuft lokal, greift ausschließlich lesend zu und arbeitet über die Zotero-Web-API mit der synchronisierten Kopie Ihrer Bibliothek statt mit der Datenbank auf Ihrem Rechner. Sie können ihn auf eine einzelne Sammlung beschränken, damit das Modell beim Thema bleibt, oder ganz ohne API-Schlüssel auf eine öffentliche Bibliothek richten. Ich teile ihn als kleines Experiment für alle, die die Idee ausprobieren oder darauf aufbauen möchten. Rechnen Sie aber mit Fehlern und Ecken und Kanten: Im echten Einsatz hat er sich noch nicht bewährt.</p></div>
+    <p class="project-links"><a href="https://github.com/ZhongxuanWu/zotero-mcp" target="_blank" rel="noopener">Quellcode <span aria-hidden="true">↗</span></a></p>
   </div>
 </article>
 </div>

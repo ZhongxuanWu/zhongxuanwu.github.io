@@ -69,12 +69,23 @@
 <article class="project" id="rank-ai-capacity">
   <figure class="plate"><a class="plate-frame plate-shot" href="https://zhongxuanwu.github.io/rank-ai-capacity/" target="_blank" rel="noopener"><img src="../../../assets/img/fun/rank-ai-capacity.webp" alt="Rank AI Capacity 投票页面：两项未来 AI 能力并排展示" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">网页应用 · 群体预测 · 16 种语言</p>
+    <p class="eyebrow">网页应用 · 群体预测</p>
     <h2 class="project-title">Rank AI Capacity</h2>
     
     <div class="prose"><p>AI 会先做到哪一件事：复原失传的历史文献，还是从伪随机机制中推算出密钥？Rank AI Capacity 把这类问题变成了一个小游戏：每一轮并排给出两项未来的 AI 能力，请你选出你认为会更早实现的那一项。所有投票汇入一个 Bradley–Terry 模型，为全部 250 项能力生成一张公开排行榜。</p>
 <p>这些能力按难度从“近在眼前”一路排到“原理上不可能”，排行榜还会对比大家给出的排序与我自己对难度的预判。网站本身是纯静态页面，投票由一个小巧的 Cloudflare Worker 处理，支持 16 种语言。欢迎来玩，这里没有标准答案。</p></div>
     <p class="project-links"><a href="https://zhongxuanwu.github.io/rank-ai-capacity/" target="_blank" rel="noopener">去投票 <span aria-hidden="true">↗</span></a><a href="https://zhongxuanwu.github.io/rank-ai-capacity/leaderboard.html" target="_blank" rel="noopener">排行榜 <span aria-hidden="true">↗</span></a><a href="https://github.com/ZhongxuanWu/rank-ai-capacity" target="_blank" rel="noopener">源代码 <span aria-hidden="true">↗</span></a></p>
+  </div>
+</article>
+<article class="project" id="zotero-mcp">
+  <figure class="plate"><a class="plate-frame plate-shot" href="https://github.com/ZhongxuanWu/zotero-mcp" target="_blank" rel="noopener"><img src="../../../assets/img/fun/zotero-mcp.webp" alt="zotero-mcp 缩略图：一叠标有红色 Z 的论文，连向一个对话气泡" loading="lazy"></a></figure>
+  <div class="project-body">
+    <p class="eyebrow">MCP 服务器 · 科研工具</p>
+    <h2 class="project-title">zotero-mcp</h2>
+    
+    <div class="prose"><p>我的论文都存放在 Zotero 里，我希望平时用的 AI 智能体也能直接在里面查资料。zotero-mcp 是一个遵循模型上下文协议（MCP）的小型服务器，让 Claude Code、Codex CLI 这类工具可以浏览我的文献分类、搜索论文、查看条目详情，并读取 Zotero 已经索引好的 PDF 全文。它的灵感来自 <a href="https://github.com/yilewang/llm-for-zotero" target="_blank" rel="noopener">llm-for-zotero</a>：那个项目把 LLM 带进 Zotero，而这个项目把 Zotero 带进 LLM。</p>
+<p>它在本地运行，只读不写，通过 Zotero Web API 读取已同步的文献库，而不是直接访问电脑上的数据库。你可以把它限定在某一个分类上，让模型专注于相关文献；也可以不用任何 API 密钥，直接读取公开的文献库。我把它作为一个小实验分享出来，欢迎感兴趣的人试用或在此基础上继续开发。不过它还没有经过真实使用的检验，难免会有 bug 和不完善的地方。</p></div>
+    <p class="project-links"><a href="https://github.com/ZhongxuanWu/zotero-mcp" target="_blank" rel="noopener">源代码 <span aria-hidden="true">↗</span></a></p>
   </div>
 </article>
 </div>
