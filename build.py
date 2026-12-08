@@ -637,8 +637,10 @@ def render_about(p: Page) -> str:
 def render_publications(p: Page) -> str:
     ui = p.ui
     pubs = p.data["pubs"]
+    conf = [x for x in pubs if x["type"] != "article"]
     groups = [("journals", [x for x in pubs if x["type"] == "article"]),
-              ("conferences", [x for x in pubs if x["type"] != "article"])]
+              ("conference_papers", [x for x in conf if x.get("kind", "").lower() != "abstract"]),
+              ("conference_abstracts", [x for x in conf if x.get("kind", "").lower() == "abstract"])]
     groups_html = "\n".join(
         f"""<section class="pub-group" aria-labelledby="{gid}-h">
   {section_head(ui[gid], gid + "-h")}

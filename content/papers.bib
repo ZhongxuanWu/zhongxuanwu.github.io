@@ -1,7 +1,9 @@
-% Publications. @article entries are listed under "Journal articles" and
-% @inproceedings entries under "Conference papers & abstracts", newest first.
+% Publications, newest first. @article entries are listed under "Journal articles",
+% @inproceedings entries under "Conference papers", and @inproceedings entries with
+% kind = {abstract} under "Conference abstracts".
 %
 % Extra fields understood by build.py:
+%   kind     = {abstract}    list under "Conference abstracts" (posters, talks)
 %   selected = {true}        also show on the About page
 %   preview  = {file.webp}   thumbnail from assets/img/pubs/ (About page)
 %   code     = {url}         "Code" link
@@ -49,6 +51,7 @@
   month={May},
   address={St. Pete Beach, FL, USA},
   organization={Vision Sciences Society},
+  kind={abstract}
 }
 
 @inproceedings{liu2025route,
@@ -69,12 +72,14 @@
   year={2024},
   month={August},
   address={Boston, MA, USA},
-  pdf={https://2024.ccneuro.org/pdf/378_Paper_authored_paper_authored.pdf}
+  pdf={https://2024.ccneuro.org/pdf/378_Paper_authored_paper_authored.pdf},
+  kind={abstract}
 }
 
 @inproceedings{wu2024pivae,
   title={Robust identification of neural manifolds using pi-VAE},
   author={Wu, Zhongxuan and Wei, Xue-Xin},
   booktitle={Society for Neuroscience Annual Meeting (SfN 2024)},
-  year={2024}
+  year={2024},
+  kind={abstract}
 }

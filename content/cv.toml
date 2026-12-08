@@ -45,6 +45,16 @@ id = "experiences"
 title = { en = "Experiences", zh = "经历", de = "Erfahrung" }
 
   [[section.group]]
+  title = { en = "Research", zh = "科研", de = "Forschung" }
+
+    [[section.group.entry]]
+    start = "2021-03"
+    end = "2022-07"
+    title = { en = "Research Intern, Department of Brain and Cognitive Sciences, MIT", zh = "科研实习生，麻省理工学院脑与认知科学系", de = "Forschungspraktikum, Department of Brain and Cognitive Sciences, MIT" }
+    org = { en = "Supervisors: Prof. Guangyu Robert Yang, Prof. Michael Halassa, and Dr. Wei-Long Zheng", zh = "指导老师：Guangyu Robert Yang 教授、Michael Halassa 教授、Wei-Long Zheng 博士", de = "Betreuung: Prof. Guangyu Robert Yang, Prof. Michael Halassa und Dr. Wei-Long Zheng" }
+    detail = { en = "I co-developed a recurrent neural network model of the prefrontal cortex–mediodorsal thalamus (PFC–MD) circuit, in which Hebbian plasticity lets the network rapidly infer its current context and MD feedback gates context-irrelevant PFC units. On cognitive tasks learned one after another, this gating improved context switching and reduced catastrophic forgetting. The work was published in [*Nature Communications*](https://doi.org/10.1038/s41467-024-52289-3) in 2024.", zh = "我参与构建了一个前额叶皮层–丘脑背内侧核（PFC–MD）循环神经网络模型：Hebbian 可塑性使网络能够快速推断当前所处的情境，MD 的反馈则屏蔽与当前情境无关的 PFC 单元。在依次学习多个认知任务时，这种门控机制改善了情境切换，并缓解了灾难性遗忘。该工作于 2024 年发表在 [*Nature Communications*](https://doi.org/10.1038/s41467-024-52289-3) 上。", de = "Ich habe ein rekurrentes neuronales Netzwerkmodell des Schaltkreises aus präfrontalem Kortex und mediodorsalem Thalamus (PFC-MD) mitentwickelt, in dem Hebb’sche Plastizität dem Netz erlaubt, rasch auf den aktuellen Kontext zu schließen, während MD-Feedback kontextirrelevante PFC-Einheiten ausblendet. Bei nacheinander gelernten kognitiven Aufgaben verbesserte dieses Gating den Kontextwechsel und milderte katastrophales Vergessen. Die Arbeit erschien 2024 in [*Nature Communications*](https://doi.org/10.1038/s41467-024-52289-3)." }
+
+  [[section.group]]
   title = { en = "Teaching", zh = "教学", de = "Lehre" }
 
     [[section.group.entry]]
