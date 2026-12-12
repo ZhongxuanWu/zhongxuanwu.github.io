@@ -4,6 +4,12 @@
 # the News page shows all of them.
 
 [[item]]
+date = "2026-12-12"
+en = "Donated a small amount. Hope this makes you further on the other side. RIP Jacky Jiecai Liang."
+zh = "仅以绵薄之力，希望梁杰财在彼岸能够幸福。"
+de = "Ich habe einen kleinen Betrag gespendet. Ich hoffe, dass dir das im Jenseits ein Stück weiterhilft. Ruhe in Frieden, Jacky Jiecai Liang."
+
+[[item]]
 date = "2026-12-07"
 en = "My homepage has a new look again, rebuilt from scratch as a lightweight static site without Jekyll."
 zh = "个人主页再次焕新：告别 Jekyll，从零重建为一个轻量的静态网站。"
