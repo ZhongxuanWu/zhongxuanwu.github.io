@@ -538,28 +538,6 @@ main { flex: 1; padding-top: clamp(32px, 6vw, 60px); padding-bottom: clamp(56px,
 
 /* ------------------------------------------------------------------ projects */
 
-.subnav {
-  display: inline-flex;
-  gap: 2px;
-  margin-bottom: 22px;
-  padding: 3px;
-  background: var(--bg-raised);
-  border: 1px solid var(--rule);
-  border-radius: 999px;
-}
-.subnav a {
-  padding: 5px 15px;
-  font-size: 13.5px;
-  font-weight: 500;
-  color: var(--muted);
-  text-decoration: none;
-  border-radius: 999px;
-  transition: background-color 0.15s ease, color 0.15s ease;
-}
-.subnav a:hover { color: var(--text); }
-.subnav a[aria-current="page"] { background: var(--text); color: var(--bg); }
-
-
 .project {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr);
@@ -765,7 +743,7 @@ a.plate-shot { cursor: pointer; }
 }
 
 @media print {
-  .site-header, .site-footer, .to-top, .lightbox, .filter, .subnav { display: none !important; }
+  .site-header, .site-footer, .to-top, .lightbox, .filter { display: none !important; }
   body { background: #fff; color: #000; }
   .plate { position: static; }
   a { color: inherit; text-decoration: none; }

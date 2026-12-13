@@ -453,9 +453,9 @@ def section_head(title: str, hid: str, more_href: str | None = None, more_label:
     return f'<div class="section-head"><h2 id="{hid}">{esc(title)}</h2>{more}</div>'
 
 
-def page_head(p: Page, title: str, lead_html: str = "", above: str = "") -> str:
+def page_head(p: Page, title: str, lead_html: str = "") -> str:
     lead = f'<div class="lead">{lead_html}</div>' if lead_html else ""
-    return f'<header class="page-head">{above}<h1>{esc(title)}</h1>{lead}</header>'
+    return f'<header class="page-head"><h1>{esc(title)}</h1>{lead}</header>'
 
 
 def news_list(p: Page, items: list[dict]) -> str:
@@ -587,13 +587,6 @@ def project(p: Page, proj: dict, labels: dict, heading: str = "h2") -> str:
 </article>"""
 
 
-def subnav(p: Page) -> str:
-    def tab(key):
-        current = ' aria-current="page"' if p.key == key else ""
-        return f'<a href="{p.page(key)}"{current}>{esc(p.ui["nav_" + key])}</a>'
-    return f'<nav class="subnav" aria-label="{esc(p.ui["projects"])}">{tab("research")}{tab("fun")}</nav>'
-
-
 # --------------------------------------------------------------------------- pages
 
 def render_about(p: Page) -> str:
@@ -664,7 +657,7 @@ def render_projects(p: Page, which: str) -> str:
     data = p.data["projects"][which]
     labels = p.data["projects"]["research"].get("svg_labels", {}).get(p.lang, {})
     title = p.t(data["title"])
-    parts = [page_head(p, title, p.blocks(p.t(data["lead"])), above=subnav(p))]
+    parts = [page_head(p, title, p.blocks(p.t(data["lead"])))]
     parts.append('<div class="projects">\n' + "\n".join(project(p, x, labels) for x in data["project"]) + "\n</div>")
     return layout(p, title, "\n".join(parts))
 
