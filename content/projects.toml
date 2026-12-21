@@ -53,8 +53,8 @@ In Ableitungen aus der CA1-Region von Ratten enthielten viele Ereignisse Trajekt
   tags = { en = "Primate frontal eye field · Decision-making · Neuropixels", zh = "灵长类额叶眼区 · 决策 · Neuropixels", de = "Frontales Augenfeld bei Primaten · Entscheidungsfindung · Neuropixels" }
   status = { en = "Ongoing · VSS 2026", zh = "进行中 · VSS 2026", de = "Laufend · VSS 2026" }
   people = { en = "With Hiroichi Yoshida, Eyal Seidemann, and Xue-Xin Wei", zh = "合作者：Hiroichi Yoshida、Eyal Seidemann、Xue-Xin Wei", de = "Mit Hiroichi Yoshida, Eyal Seidemann und Xue-Xin Wei" }
-  svg = "research/ramp-step.svg"
-  alt = { en = "Sketch: noisy single trials that either ramp or step, both averaging to the same straight line", zh = "示意图：逐渐爬升或突然跳变的单试次活动，平均后得到同一条直线", de = "Skizze: verrauschte Einzeltrials, die entweder ansteigen oder springen und gemittelt dieselbe Gerade ergeben" }
+  image = "research/fef-model-selection.webp"
+  alt = { en = "Bounded drift-diffusion and stepping models of the decision variable. AIC and BIC favor drift-diffusion in all seven FEF recording sessions.", zh = "决策变量的有界漂移扩散模型与跳变模型。七次额叶眼区记录中，AIC 和 BIC 均支持漂移扩散模型。", de = "Begrenztes Drift-Diffusionsmodell und Sprungmodell der Entscheidungsvariable. AIC und BIC sprechen in allen sieben FEF-Aufnahmen für das Drift-Diffusionsmodell." }
   summary.en = '''
 When a monkey judges a briefly flashed visual stimulus, does decision-related activity in the frontal eye field (FEF) ramp up gradually or jump between discrete states? Ramping and stepping can produce the same trial-averaged response; only single trials can tell them apart. Working with Neuropixels recordings in collaboration with the Seidemann Lab, we cast these competing hypotheses as state-space models and let the single-trial neural evidence decide between them.
 
@@ -77,8 +77,8 @@ Außerdem trainieren wir datengestützte rekurrente neuronale Netze, die das FEF
   tags = { en = "Latent-variable models · Representational geometry", zh = "潜变量模型 · 表征几何", de = "Modelle mit latenten Variablen · Repräsentationsgeometrie" }
   status = { en = "Ongoing · SfN 2024", zh = "进行中 · SfN 2024", de = "Laufend · SfN 2024" }
   people = { en = "With Xue-Xin Wei", zh = "合作者：Xue-Xin Wei", de = "Mit Xue-Xin Wei" }
-  svg = "research/latent-ring.svg"
-  alt = { en = "Sketch: a model maps a spike raster onto points on a ring", zh = "示意图：模型把放电栅格图映射为环上的点", de = "Skizze: ein Modell bildet ein Spike-Raster auf Punkte auf einem Ring ab" }
+  image = "research/pivae-benchmark.webp"
+  alt = { en = "Benchmarks comparing piVAE2 and five other methods on simulated spike counts. Plots show embeddings, dissimilarity matrices and validation scores for continuous and discrete labels.", zh = "在模拟神经元放电计数上比较 piVAE2 与其他五种方法。图中展示了连续和离散标签下的嵌入、表征相异性矩阵和验证集得分。", de = "Benchmark von piVAE2 und fünf weiteren Methoden anhand simulierter Spike-Zählungen. Die Diagramme zeigen Einbettungen, Unähnlichkeitsmatrizen und Validierungsergebnisse für kontinuierliche und diskrete Labels." }
   summary.en = '''
 Recovering the latent structure hidden in neural population activity is central to systems neuroscience, yet many latent-variable models give answers that shift from one fit to the next. Building on [pi-VAE](https://arxiv.org/abs/2011.04798), I am developing identifiable nonlinear latent-variable models that map population spiking onto a low-dimensional latent structure, robustly recovering neural representations and their dynamics.
 
@@ -140,35 +140,6 @@ A collaborative study of where people look while driving in a simulator: how gaz
   summary.de = '''
 Eine Kooperationsstudie dazu, wohin Menschen beim Fahren im Simulator schauen: wie sich der Blick verändert, wenn eine Strecke vertraut wird, und wie er zwischen Szenarien und Personen variiert.
 '''
-
-# Translated labels for the text inside the two research SVGs.
-[research.svg_labels.zh]
-"Ramping" = "爬升"
-"Stepping" = "跳变"
-"time" = "时间"
-"decision variable" = "决策变量"
-"single trials" = "单试次"
-"trial average" = "试次平均"
-"Neural activity" = "神经活动"
-"neurons × time" = "神经元 × 时间"
-"model" = "模型"
-"Latent structure" = "潜在结构"
-"latent angle" = "潜在角度"
-"low-dimensional" = "低维"
-
-[research.svg_labels.de]
-"Ramping" = "Anstieg"
-"Stepping" = "Sprung"
-"time" = "Zeit"
-"decision variable" = "Entscheidungsvariable"
-"single trials" = "Einzeltrials"
-"trial average" = "Mittelwert"
-"Neural activity" = "Neuronale Aktivität"
-"neurons × time" = "Neuronen × Zeit"
-"model" = "Modell"
-"Latent structure" = "Latente Struktur"
-"latent angle" = "latenter Winkel"
-"low-dimensional" = "niedrigdimensional"
 
 [fun]
 title = { en = "Fun", zh = "趣味", de = "Nebenprojekte" }
