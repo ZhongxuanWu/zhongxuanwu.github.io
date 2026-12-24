@@ -571,16 +571,13 @@ def project(p: Page, proj: dict, labels: dict, heading: str = "h2") -> str:
     else:
         media = ""
     figure = f'<figure class="plate">{media}</figure>' if media else ""
-    meta = " · ".join(x for x in (p.inline(t(proj.get("status", ""))), esc(t(proj.get("people", "")))) if x)
     links = "".join(
         ext_link(link["url"], esc(t(link["label"])) + ' <span aria-hidden="true">↗</span>') for link in proj.get("links", [])
     )
     return f"""<article class="project{'' if figure else ' no-media'}" id="{esc(proj["id"])}">
   {figure}
   <div class="project-body">
-    <p class="eyebrow">{esc(t(proj.get("tags", "")))}</p>
     <{heading} class="project-title">{esc(t(proj["title"]))}</{heading}>
-    {f'<p class="project-meta">{meta}</p>' if meta else ""}
     <div class="prose">{p.blocks(t(proj["summary"]))}</div>
     {f'<p class="project-links">{links}</p>' if links else ""}
   </div>
