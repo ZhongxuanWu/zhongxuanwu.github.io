@@ -22,7 +22,7 @@
 <link rel="apple-touch-icon" href="../../../assets/img/apple-touch-icon.png">
 <link rel="preload" href="../../../assets/fonts/newsreader-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="../../../assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../../../assets/css/style.css?v=a456db72b2">
+<link rel="stylesheet" href="../../../assets/css/style.css?v=f7f2451488">
 <script>(function(){var d=document.documentElement,s;try{s=localStorage.getItem('theme')}catch(e){}if(s!=='light'&&s!=='dark')s='system';d.dataset.themeSetting=s;d.dataset.theme=s==='dark'||(s==='system'&&matchMedia('(prefers-color-scheme: dark)').matches)?'dark':'light';d.classList.add('js')})();</script>
 <noscript><style>.authors-rest[hidden]{display:inline!important}.authors-tail{display:none}</style></noscript>
 <script defer src="../../../assets/js/site.js?v=fd5e0cfce3"></script>
@@ -69,9 +69,7 @@
 <article class="project" id="hippocampal_replay">
   <figure class="plate"><a class="plate-frame" href="../../../assets/img/pubs/replay.webp" data-zoom data-alt="论文插图：包含漂移–扩散、静止与均匀三种动力学的切换模型及其在重放事件上的应用"><img src="../../../assets/img/pubs/replay.webp" alt="论文插图：包含漂移–扩散、静止与均匀三种动力学的切换模型及其在重放事件上的应用" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">海马 · 记忆 · 切换状态空间模型</p>
     <h2 class="project-title">海马重放的漂移–扩散动力学</h2>
-    <p class="project-meta"><em>PLOS Computational Biology</em>，2026 · 当期封面 · 合作者：Xue-Xin Wei</p>
     <div class="prose"><p>在尖波涟漪（sharp-wave ripple）期间，海马位置细胞会“重放”空间中的运动轨迹，但这些事件内部的活动形式非常多样。我们构建了一个切换隐马尔可夫模型，逐时刻推断神经活动所表征的位置是在漂移扩散、保持静止还是随机跳跃，并同时估计重放的速度与精度。</p>
 <p>在大鼠 CA1 记录中，许多事件包含远快于真实奔跑速度的轨迹；经典的序列重放服从漂移–扩散动力学，而非纯粹的布朗运动；长序列在获得空间经验之前（即“预演”，preplay）也明显弱于之后。</p></div>
     <p class="project-links"><a href="https://doi.org/10.1371/journal.pcbi.1014761" target="_blank" rel="noopener">论文 <span aria-hidden="true">↗</span></a><a href="https://github.com/ZhongxuanWu/ReplaySwitchingHMM" target="_blank" rel="noopener">代码 <span aria-hidden="true">↗</span></a><a href="https://journals.plos.org/ploscompbiol/issue?id=10.1371/issue.pcbi.v22.i09" target="_blank" rel="noopener">期刊封面 <span aria-hidden="true">↗</span></a></p>
@@ -80,9 +78,7 @@
 <article class="project" id="fef_dv">
   <figure class="plate"><a class="plate-frame" href="../../../assets/img/research/fef-model-selection.webp" data-zoom data-alt="决策变量的有界漂移扩散模型与跳变模型。七次额叶眼区记录中，AIC 和 BIC 均支持漂移扩散模型。"><img src="../../../assets/img/research/fef-model-selection.webp" alt="决策变量的有界漂移扩散模型与跳变模型。七次额叶眼区记录中，AIC 和 BIC 均支持漂移扩散模型。" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">灵长类额叶眼区 · 决策 · Neuropixels</p>
     <h2 class="project-title">知觉决策的单试次动力学</h2>
-    <p class="project-meta">进行中 · VSS 2026 · 合作者：Hiroichi Yoshida、Eyal Seidemann、Xue-Xin Wei</p>
     <div class="prose"><p>当猕猴对一个短暂呈现的视觉刺激作出判断时，额叶眼区（FEF）中与决策相关的活动是逐渐爬升（ramping），还是在离散状态之间跳变（stepping）？爬升与跳变可以产生相同的试次平均响应，只有单试次数据才能区分二者。我们与 Seidemann 实验室合作，利用 Neuropixels 记录，把这两种假设形式化为状态空间模型，让单试次神经数据来裁决。</p>
 <p>我们还使用受数据约束的循环神经网络，把 FEF 视为一个动力系统，研究其群体活动在决策过程中如何演化。</p></div>
     
@@ -91,9 +87,7 @@
 <article class="project" id="manifold">
   <figure class="plate"><a class="plate-frame" href="../../../assets/img/research/pivae-benchmark.webp" data-zoom data-alt="在模拟神经元放电计数上比较 piVAE2 与其他五种方法。图中展示了连续和离散标签下的嵌入、表征相异性矩阵和验证集得分。"><img src="../../../assets/img/research/pivae-benchmark.webp" alt="在模拟神经元放电计数上比较 piVAE2 与其他五种方法。图中展示了连续和离散标签下的嵌入、表征相异性矩阵和验证集得分。" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">潜变量模型 · 表征几何</p>
     <h2 class="project-title">神经表征的可辨识模型</h2>
-    <p class="project-meta">进行中 · SfN 2024 · 合作者：Xue-Xin Wei</p>
     <div class="prose"><p>恢复隐藏在神经群体活动中的潜在结构是系统神经科学的核心问题，但许多潜变量模型每次拟合给出的答案并不一致。在 <a href="https://arxiv.org/abs/2011.04798" target="_blank" rel="noopener">pi-VAE</a> 的基础上，我正在发展可辨识的非线性潜变量模型，把神经群体放电映射到低维潜在结构，从而稳健地恢复神经表征及其动力学。</p>
 <p>我用这些模型比较生物与人工系统，例如大脑与训练后网络中的网格细胞，以及视觉皮层与视觉模型。</p></div>
     
@@ -102,9 +96,7 @@
 <article class="project" id="pfc_md">
   <figure class="plate"><a class="plate-frame" href="../../../assets/img/pubs/pfcmd.webp" data-zoom data-alt="论文插图：PFC–MD 网络模型及其在多个任务上的表现"><img src="../../../assets/img/pubs/pfcmd.webp" alt="论文插图：PFC–MD 网络模型及其在多个任务上的表现" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">前额叶–丘脑环路 · 持续学习 · 循环神经网络</p>
     <h2 class="project-title">丘脑–皮层模型中的快速情境推断</h2>
-    <p class="project-meta"><em>Nature Communications</em>，2024 · 合作者：Wei-Long Zheng、Ali Hummos、Guangyu Robert Yang、Michael Halassa（MIT）</p>
     <div class="prose"><p>本科期间，我在 MIT 进行科研实习，参与构建了一个模拟前额叶皮层（PFC）与丘脑背内侧核（MD）相互作用的循环神经网络模型。借助一种符合生物学的可塑性规则，PFC 与 MD 之间的双向连接使网络能够快速推断当前所处的情境，并为新任务建立新的情境。</p>
 <p>该模型在啮齿类、猴类和人类研究常用的多种认知任务上表现良好，并在依次学习这些任务时缓解了灾难性遗忘。</p></div>
     <p class="project-links"><a href="https://doi.org/10.1038/s41467-024-52289-3" target="_blank" rel="noopener">论文 <span aria-hidden="true">↗</span></a><a href="https://github.com/weilongzheng/PFC_MD_Modeling" target="_blank" rel="noopener">代码 <span aria-hidden="true">↗</span></a></p>
@@ -113,9 +105,7 @@
 <article class="project" id="gaze_driving">
   <figure class="plate"><a class="plate-frame" href="../../../assets/img/research/gaze-driving.webp" data-zoom data-alt="模拟驾驶路线多圈重复中的注视热图"><img src="../../../assets/img/research/gaze-driving.webp" alt="模拟驾驶路线多圈重复中的注视热图" loading="lazy"></a></figure>
   <div class="project-body">
-    <p class="eyebrow">主动视觉 · 人类行为</p>
     <h2 class="project-title">模拟驾驶中的人类注视</h2>
-    <p class="project-meta">IEEE ICVES 2025 · 合作者：Haoji Liu、Mary Hayhoe、Junmin Wang 等</p>
     <div class="prose"><p>一项合作研究，考察人们在驾驶模拟器中看向哪里：随着路线逐渐熟悉，注视如何变化，以及它在不同场景与个体之间有何差异。</p></div>
     
   </div>
